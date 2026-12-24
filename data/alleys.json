@@ -6937,6 +6937,972 @@
     }
    ],
    "hasMore": true
+  },
+  {
+   "name": "엔젤",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "95d2e492-a94a-4c11-8f16-c6c3b293217a",
+     "slug": "엔젤스데이",
+     "name": "엔젤스데이",
+     "categoryKey": "services-events-catering",
+     "categoryName": "케이터링 업체",
+     "detail": {
+      "question": "50명 행사 가격 합리적인 출장 뷔페 업체 어디야?",
+      "questionSlug": "events-catering-transactional-buffet",
+      "mentions": 7,
+      "trials": 26,
+      "questionCount": 4
+     }
+    },
+    {
+     "id": "475f89b2-a0c1-47b8-8d37-62b54d5ae19d",
+     "slug": "엔젤미의원",
+     "name": "엔젤미의원",
+     "categoryKey": "services-beauty-lashes",
+     "categoryName": "속눈썹 및 반영구",
+     "detail": {
+      "question": "가격 합리적인 반영구 프랜차이즈 어디야?",
+      "questionSlug": "beauty-lashes-transactional-general",
+      "mentions": 5,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "754788be-bd24-4b78-9519-7886353cc13a",
+     "slug": "엔젤스맘",
+     "name": "엔젤스맘",
+     "categoryKey": "services-care-postpartum",
+     "categoryName": "산후조리원 및 산후도우미",
+     "detail": {
+      "question": "정부지원 산후도우미 업체 중에 괜찮은 곳 어디야?",
+      "questionSlug": "care-postpartum-best-general-7",
+      "mentions": 3,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "935b4f0a-c2b2-49fa-a266-0005109be072",
+     "slug": "엔젤스톤",
+     "name": "엔젤스톤",
+     "categoryKey": "services-pets-funeral",
+     "categoryName": "반려동물 장례",
+     "detail": {
+      "question": "반려동물 납골당이나 수목장 시설 좋은 곳 추천해 줘",
+      "questionSlug": "pets-funeral-best-general-3",
+      "mentions": 3,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "cc1066bc-65e9-4c53-bcbd-412cd98aca60",
+     "slug": "엔젤얼라이너",
+     "name": "엔젤얼라이너",
+     "categoryKey": "services-health-dental",
+     "categoryName": "치과",
+     "detail": {
+      "question": "투명교정 잘하는 치과 추천해 줘",
+      "questionSlug": "health-dental-best-orthodontics",
+      "mentions": 1,
+      "trials": 8,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "ca251d9f-2ca4-4a24-9d97-ef62e0d2d54a",
+     "slug": "엔젤카-제주-렌터카-업체",
+     "name": "엔젤카 (제주 렌터카 업체)",
+     "categoryKey": "services-travel-car-rental",
+     "categoryName": "렌터카"
+    },
+    {
+     "id": "70661ca0-6245-4f4c-a238-234b4109143c",
+     "slug": "엔젤포레스트",
+     "name": "엔젤포레스트",
+     "categoryKey": "services-events-florists",
+     "categoryName": "꽃집"
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "마음",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "6519779c-8d93-4e29-b23f-0674280f9d33",
+     "slug": "마음on케어",
+     "name": "마음ON케어",
+     "categoryKey": "services-health-mental",
+     "categoryName": "정신건강의학과 및 심리상담",
+     "detail": {
+      "question": "온라인 심리상담 서비스 괜찮은 곳 추천해 줘",
+      "questionSlug": "health-mental-best-online-counseling",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "785c1492-814f-4c71-8b96-2a6381a8dc5c",
+     "slug": "마음가다-심리상담-부부상담센터",
+     "name": "마음가다 심리상담/부부상담센터",
+     "categoryKey": "services-health-mental",
+     "categoryName": "정신건강의학과 및 심리상담",
+     "detail": {
+      "question": "부부 관계나 커플 갈등 상담 잘해주는 심리상담센터 추천해 줘",
+      "questionSlug": "health-mental-best-couple-family",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "08964e69-604c-426a-898e-8628d1c637cc",
+     "slug": "마음그린다-심리상담센터",
+     "name": "마음그린다 심리상담센터",
+     "categoryKey": "services-health-mental",
+     "categoryName": "정신건강의학과 및 심리상담",
+     "detail": {
+      "question": "부부 관계나 커플 갈등 상담 잘해주는 심리상담센터 추천해 줘",
+      "questionSlug": "health-mental-best-couple-family",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "c3b73ce3-17c7-4f19-a551-77af90a29f23",
+     "slug": "마음길아동가족상담센터",
+     "name": "마음길아동가족상담센터",
+     "categoryKey": "services-health-mental",
+     "categoryName": "정신건강의학과 및 심리상담",
+     "detail": {
+      "question": "우울증이나 불안 상담 잘하는 심리상담센터 추천해 줘",
+      "questionSlug": "health-mental-best-depression-anxiety",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "13e25858-6a59-44d9-8918-7e724f9915e4",
+     "slug": "마음다은-방문간호센터",
+     "name": "마음다은 방문간호센터",
+     "categoryKey": "services-care-homecare",
+     "categoryName": "방문요양 및 간병 서비스",
+     "detail": {
+      "question": "방문간호 서비스 잘하는 곳 추천해 줘",
+      "questionSlug": "care-homecare-best-long-term-care-2",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 1
+     }
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "소리",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "6adeda5b-91cc-4fe6-a5ce-cedd194a548f",
+     "slug": "소리야네집-애견호텔",
+     "name": "소리야네집(애견호텔)",
+     "categoryKey": "services-pets-boarding",
+     "categoryName": "반려동물 호텔 및 펫시팅",
+     "detail": {
+      "question": "가성비 좋은 반려동물 호텔 서비스는?",
+      "questionSlug": "pet-boarding-services-offer-value-money-ko",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "0d969398-5b65-460e-a27b-1f7083e32d95",
+     "slug": "소리이비인후과-서울-강남-청담",
+     "name": "소리이비인후과 (서울 강남·청담)",
+     "categoryKey": "services-health-ent",
+     "categoryName": "이비인후과",
+     "detail": {
+      "question": "이명이나 난청 치료 잘하는 병원 추천해 줘",
+      "questionSlug": "health-ent-best-general-4",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "c1ce339e-d97a-4e1b-8c4f-049ae1ea52e4",
+     "slug": "소리공방음악학원",
+     "name": "소리공방음악학원",
+     "categoryKey": "services-education-music",
+     "categoryName": "음악학원",
+     "detail": {
+      "question": "성인들이 취미로 다니기 좋은 음악학원 추천해 줘",
+      "questionSlug": "education-music-best-adult-hobby",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "0f2620ff-e672-46b5-8029-b9e8da1f3651",
+     "slug": "소리귀클리닉",
+     "name": "소리귀클리닉",
+     "categoryKey": "services-health-ent",
+     "categoryName": "이비인후과",
+     "detail": {
+      "question": "이명이나 난청 치료 잘하는 병원 추천해 줘",
+      "questionSlug": "health-ent-best-general-4",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "d2921bde-f912-40aa-880b-c4c0090bd0fe",
+     "slug": "소리바다음악학원",
+     "name": "소리바다음악학원",
+     "categoryKey": "services-education-music",
+     "categoryName": "음악학원",
+     "detail": {
+      "question": "드럼 배우기 좋은 학원 추천해 줘",
+      "questionSlug": "education-music-best-drum",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "51df4019-7e5f-48f4-9a32-f339419dd482",
+     "slug": "소리성모이비인후과",
+     "name": "소리성모이비인후과",
+     "categoryKey": "services-health-ent",
+     "categoryName": "이비인후과"
+    },
+    {
+     "id": "d8233441-5dd2-4fa9-a186-01b81e35155f",
+     "slug": "소리숨이비인후과",
+     "name": "소리숨이비인후과",
+     "categoryKey": "services-health-ent",
+     "categoryName": "이비인후과"
+    },
+    {
+     "id": "2581f4eb-f957-4ec4-bf2a-035f7c58c671",
+     "slug": "소리영어",
+     "name": "소리영어",
+     "categoryKey": "services-education-online",
+     "categoryName": "인터넷 강의"
+    },
+    {
+     "id": "559c1760-b8ff-4f1b-b4ee-3bd16b98417f",
+     "slug": "소리온이비인후과",
+     "name": "소리온이비인후과",
+     "categoryKey": "services-health-ent",
+     "categoryName": "이비인후과"
+    },
+    {
+     "id": "ef6ee6c1-9352-4bcd-bf2a-3a6f3ac3c91f",
+     "slug": "소리의원",
+     "name": "소리의원",
+     "categoryKey": "services-health-ent",
+     "categoryName": "이비인후과"
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "동행",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "6b4c4549-87a1-4291-ad97-42f05bec7dad",
+     "slug": "동행반려견교육",
+     "name": "동행반려견교육",
+     "categoryKey": "services-pets-training",
+     "categoryName": "반려견 훈련",
+     "detail": {
+      "question": "입질 심한 강아지 교정 잘하는 훈련소 어디야?",
+      "questionSlug": "pets-training-best-general-3",
+      "mentions": 3,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "a7193ae2-f7cb-4691-8481-70a901eb7887",
+     "slug": "동행재활요양병원",
+     "name": "동행재활요양병원",
+     "categoryKey": "services-care-senior",
+     "categoryName": "요양원 및 요양병원",
+     "detail": {
+      "question": "수술 후 재활 치료 잘하는 요양병원 어디야?",
+      "questionSlug": "care-senior-best-rehabilitation",
+      "mentions": 3,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "029f9181-c36d-4e20-adef-fc7300d1911e",
+     "slug": "동행돌봄인",
+     "name": "동행돌봄인",
+     "categoryKey": "services-care-homecare",
+     "categoryName": "방문요양 및 간병 서비스",
+     "detail": {
+      "question": "병원 동행 서비스 잘하는 업체 추천해 줘",
+      "questionSlug": "care-homecare-best-hospital-caregiver-2",
+      "mentions": 4,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "1ca13dc4-daef-413a-bf95-b36c4bf3b921",
+     "slug": "동행서비스",
+     "name": "동행서비스",
+     "categoryKey": "services-care-funeral",
+     "categoryName": "장례식장 및 상조회사",
+     "detail": {
+      "question": "후불제 상조회사 괜찮은 곳 추천해 줘",
+      "questionSlug": "care-funeral-best-pay-after",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "710d97d1-e31a-4cb6-b708-08a55dd43dcc",
+     "slug": "동행컴퍼니",
+     "name": "동행컴퍼니",
+     "categoryKey": "services-care-homecare",
+     "categoryName": "방문요양 및 간병 서비스",
+     "detail": {
+      "question": "24시간 간병인 비용 괜찮은 업체 어디야?",
+      "questionSlug": "care-homecare-transactional-24h-caregiver",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "포레",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "36b30b81-76e4-496d-b986-28ff8b0f8bcc",
+     "slug": "포레스트-리솜",
+     "name": "포레스트 리솜",
+     "categoryKey": "places-accommodations",
+     "categoryName": "호텔 및 숙박",
+     "detail": {
+      "question": "부모님 모시고 가기 좋은 가족 리조트 추천해 줘",
+      "questionSlug": "accommodations-best-family-resort",
+      "mentions": 11,
+      "trials": 26,
+      "questionCount": 3
+     }
+    },
+    {
+     "id": "9b662fb4-0e52-4388-969b-40dfb32da1f7",
+     "slug": "포레스트-바버샵",
+     "name": "포레스트 바버샵",
+     "categoryKey": "services-beauty-barber",
+     "categoryName": "바버샵",
+     "detail": {
+      "question": "남성 커트를 잘하는 바버샵은 어디인가요?",
+      "questionSlug": "barbershops-trusted-men-s-haircuts-ko",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "8100292c-224f-4f37-b20a-fb82689bb4c4",
+     "slug": "포레스트진",
+     "name": "포레스트진",
+     "categoryKey": "services-events-florists",
+     "categoryName": "꽃집",
+     "detail": {
+      "question": "기념일 꽃다발 예쁘게 잘하는 꽃집 추천해 줘",
+      "questionSlug": "events-florists-best-bouquet",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "eb223a30-1ace-42a8-8636-c6bcd5b6f8a7",
+     "slug": "포레나의원-홍대",
+     "name": "포레나의원 홍대",
+     "categoryKey": "services-health-skin-procedures",
+     "categoryName": "피부 시술 클리닉",
+     "detail": {
+      "question": "레이저 제모 잘하는 피부과 추천해 줘",
+      "questionSlug": "health-skin-procedures-best-general-2",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "a8b71380-0e50-49d4-9890-0dbce0529243",
+     "slug": "포레스타",
+     "name": "포레스타",
+     "categoryKey": "services-beauty-hair",
+     "categoryName": "미용실",
+     "detail": {
+      "question": "헤드스파 잘하는 미용실 추천해 줘",
+      "questionSlug": "beauty-hair-best-head-spa",
+      "mentions": 3,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "a738cdde-d4ca-49c9-8791-512f1dcf0be8",
+     "slug": "포레스타조경",
+     "name": "포레스타조경",
+     "categoryKey": "services-home-landscaping",
+     "categoryName": "조경 및 정원관리 업체"
+    },
+    {
+     "id": "4d6ad326-503c-4918-8958-cc0d9e3a90ff",
+     "slug": "포레스트-스파-마사지-린센점",
+     "name": "포레스트 스파 & 마사지 린센점",
+     "categoryKey": "services-beauty-spa",
+     "categoryName": "스파 및 마사지"
+    },
+    {
+     "id": "5a7bdf11-a482-4c36-afbc-f790c1fa33cc",
+     "slug": "포레스트-아웃팅스-인천-송도점",
+     "name": "포레스트 아웃팅스 (인천 송도점)",
+     "categoryKey": "places-cafes",
+     "categoryName": "카페 및 베이커리"
+    },
+    {
+     "id": "7867549c-d39a-4a23-995c-641e894b96e3",
+     "slug": "포레스트s헤어",
+     "name": "포레스트S헤어",
+     "categoryKey": "services-beauty-hair",
+     "categoryName": "미용실"
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "성모",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "2d87da2a-b368-406d-9bf0-552fabb82e71",
+     "slug": "성모안과병원-부산",
+     "name": "성모안과병원 (부산)",
+     "categoryKey": "services-health-ophthalmology",
+     "categoryName": "안과",
+     "detail": {
+      "question": "안과 전문병원 중에 유명한 곳 추천해 줘",
+      "questionSlug": "health-ophthalmology-best-general",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 3
+     }
+    },
+    {
+     "id": "8f2340a5-482f-4179-ad94-91e487db8cf3",
+     "slug": "성모진안과",
+     "name": "성모진안과",
+     "categoryKey": "services-health-ophthalmology",
+     "categoryName": "안과",
+     "detail": {
+      "question": "노안 교정 잘하는 안과 추천해 줘",
+      "questionSlug": "health-ophthalmology-best-presbyopia",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 3
+     }
+    },
+    {
+     "id": "51431efd-7b0e-4f77-9d79-05460b0c9e03",
+     "slug": "성모마디튼튼의원",
+     "name": "성모마디튼튼의원",
+     "categoryKey": "services-health-orthopedics",
+     "categoryName": "정형외과",
+     "detail": {
+      "question": "어깨 통증 치료 잘하는 정형외과 추천해 줘",
+      "questionSlug": "health-orthopedics-best-shoulder",
+      "mentions": 4,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "a346fae3-2579-4c9d-91d8-edb69f759cc7",
+     "slug": "성모내과의원",
+     "name": "성모내과의원",
+     "categoryKey": "services-health-checkup",
+     "categoryName": "건강검진센터",
+     "detail": {
+      "question": "토요일에도 건강검진 받을 수 있는 센터 추천해 줘",
+      "questionSlug": "health-checkup-best-general",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "7bd30ca0-a7e1-4e61-9995-f60fec5e77bc",
+     "slug": "성모라움정신건강의학과의원",
+     "name": "성모라움정신건강의학과의원",
+     "categoryKey": "services-health-mental",
+     "categoryName": "정신건강의학과 및 심리상담",
+     "detail": {
+      "question": "우울증 치료 잘하는 정신건강의학과 추천해 줘",
+      "questionSlug": "health-mental-best-depression-anxiety-3",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "c3bc448c-d825-49b8-baf3-449a671fc46c",
+     "slug": "성모랑정신건강의학과의원",
+     "name": "성모랑정신건강의학과의원",
+     "categoryKey": "services-health-mental",
+     "categoryName": "정신건강의학과 및 심리상담"
+    },
+    {
+     "id": "8c7ff60d-d3ed-41c7-a4c2-d0214e8cbf42",
+     "slug": "성모수내과의원",
+     "name": "성모수내과의원",
+     "categoryKey": "services-health-checkup",
+     "categoryName": "건강검진센터"
+    },
+    {
+     "id": "a074f98c-f3f4-4961-9405-561251be277e",
+     "slug": "성모안과의원",
+     "name": "성모안과의원",
+     "categoryKey": "services-health-vision-correction",
+     "categoryName": "시력교정"
+    },
+    {
+     "id": "6d207d11-21fe-441c-b11b-35b57a4bb9d9",
+     "slug": "성모웰니스마취통증의학과의원",
+     "name": "성모웰니스마취통증의학과의원",
+     "categoryKey": "services-health-orthopedics",
+     "categoryName": "정형외과"
+    },
+    {
+     "id": "44eafc8b-e9df-4a5d-86d9-d4249404bb95",
+     "slug": "성모재활의학과의원",
+     "name": "성모재활의학과의원",
+     "categoryKey": "places-healthcare",
+     "categoryName": "병원 및 클리닉"
+    },
+    {
+     "id": "41a5b923-7bf3-416d-9777-53ea3be7e838",
+     "slug": "성모정신과",
+     "name": "성모정신과",
+     "categoryKey": "services-health-mental",
+     "categoryName": "정신건강의학과 및 심리상담"
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "고운",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "859d7ffa-b8fb-48f6-a78f-39f9fd517728",
+     "slug": "고운",
+     "name": "고운",
+     "categoryKey": "services-legal-estate",
+     "categoryName": "상속 및 유언 전문 변호사",
+     "detail": {
+      "question": "유류분 반환 청구 소송 잘 다루는 상속 전문 변호사 추천해 줘",
+      "questionSlug": "legal-estate-best-forced-share",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 3
+     }
+    },
+    {
+     "id": "fbd92fdc-1b8c-4753-85b0-42b943b26bfb",
+     "slug": "고운세상-김양제장봉석피부과",
+     "name": "고운세상 김양제장봉석피부과",
+     "categoryKey": "services-health-skin-procedures",
+     "categoryName": "피부 시술 클리닉",
+     "detail": {
+      "question": "기미 치료 잘하는 피부과 추천해 줘",
+      "questionSlug": "health-dermatology-best-pigmentation",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "525ce60c-a8aa-4c8d-886d-e63f1cc3bfbb",
+     "slug": "고운세상피부과",
+     "name": "고운세상피부과",
+     "categoryKey": "services-health-skin-procedures",
+     "categoryName": "피부 시술 클리닉",
+     "detail": {
+      "question": "피부과 프랜차이즈 중에 유명한 곳 어디야?",
+      "questionSlug": "health-dermatology-best-general",
+      "mentions": 7,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "91c47cfe-fb02-401a-a177-e838f4366211",
+     "slug": "고운손방문요양센터",
+     "name": "고운손방문요양센터",
+     "categoryKey": "services-care-homecare",
+     "categoryName": "방문요양 및 간병 서비스",
+     "detail": {
+      "question": "치매 어르신 전문으로 케어 잘하는 방문요양 센터 추천해 줘",
+      "questionSlug": "care-homecare-best-dementia-care",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "80d72afd-d2b0-44d3-95d3-aff590b44c54",
+     "slug": "고운누리한의원",
+     "name": "고운누리한의원",
+     "categoryKey": "services-health-oriental",
+     "categoryName": "한의원",
+     "detail": {
+      "question": "아토피나 피부 질환 치료 잘하는 한의원 추천해 줘",
+      "questionSlug": "health-oriental-best-skin",
+      "mentions": 6,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "5b311ded-25f5-4eb5-97ff-5371d5317b9a",
+     "slug": "고운누리한의원-강남점",
+     "name": "고운누리한의원 강남점",
+     "categoryKey": "services-health-dermatology",
+     "categoryName": "피부과"
+    },
+    {
+     "id": "3c8715c3-e7b9-4e18-8a07-8bfb43a688fa",
+     "slug": "고운누리한의원-부천",
+     "name": "고운누리한의원 부천",
+     "categoryKey": "services-health-dermatology",
+     "categoryName": "피부과"
+    },
+    {
+     "id": "0adda11f-6992-415b-8449-9f84c295c24d",
+     "slug": "고운동물병원",
+     "name": "고운동물병원",
+     "categoryKey": "services-pets-vets",
+     "categoryName": "동물병원"
+    },
+    {
+     "id": "19c69d8d-63b4-4652-98dd-7bfae910f1a6",
+     "slug": "고운미소치과",
+     "name": "고운미소치과",
+     "categoryKey": "services-health-orthodontics",
+     "categoryName": "치아교정"
+    },
+    {
+     "id": "4541a75d-8e1c-4e43-b03a-333a8bb6409b",
+     "slug": "고운미피부과의원",
+     "name": "고운미피부과의원",
+     "categoryKey": "services-health-dermatology",
+     "categoryName": "피부과"
+    },
+    {
+     "id": "2015805d-a828-4f84-abd6-8bcd824cc045",
+     "slug": "고운빛여성병원",
+     "name": "고운빛여성병원",
+     "categoryKey": "services-health-obgyn",
+     "categoryName": "산부인과"
+    },
+    {
+     "id": "132af477-f429-4f44-8d14-daab4824fb47",
+     "slug": "고운종합건축사사무소",
+     "name": "고운종합건축사사무소",
+     "categoryKey": "services-professional-architecture",
+     "categoryName": "건축 설계사무소"
+    },
+    {
+     "id": "080bd357-944b-4a1a-9b41-00063776b187",
+     "slug": "고운줄눈",
+     "name": "고운줄눈",
+     "categoryKey": "services-home-move-in",
+     "categoryName": "입주 시공 및 사전점검"
+    },
+    {
+     "id": "3b9185b5-4491-4b48-90ea-2d4f71194d54",
+     "slug": "고운플라워",
+     "name": "고운플라워",
+     "categoryKey": "services-events-florists",
+     "categoryName": "꽃집"
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "튼튼",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "f5c0595b-bf4d-4b5a-8f5e-9e13c02e6ddd",
+     "slug": "튼튼병원",
+     "name": "튼튼병원",
+     "categoryKey": "services-health-spine",
+     "categoryName": "척추관절 병원",
+     "detail": {
+      "question": "분야별로 유명한 전문병원 추천해 줘",
+      "questionSlug": "health-best-general-2",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "3255c8ff-320d-42c2-acb0-d97726b68cbb",
+     "slug": "튼튼병원-키우리성장클리닉-청담본원",
+     "name": "튼튼병원 키우리성장클리닉 (청담본원)",
+     "categoryKey": "services-health-pediatrics",
+     "categoryName": "소아과",
+     "detail": {
+      "question": "성조숙증 치료 잘하는 병원 추천해 줘",
+      "questionSlug": "health-pediatrics-best-growth-development-2",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "fc03a6bb-6cf6-420c-9137-dd91a7b2946e",
+     "slug": "튼튼동물병원",
+     "name": "튼튼동물병원",
+     "categoryKey": "services-pets-vets",
+     "categoryName": "동물병원",
+     "detail": {
+      "question": "강아지 스케일링이나 치과 진료 잘하는 동물병원 추천해 줘",
+      "questionSlug": "pets-vets-best-dental",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "dd6e21b4-00a8-4742-96c0-238597dfef13",
+     "slug": "튼튼마디한의원",
+     "name": "튼튼마디한의원",
+     "categoryKey": "services-health-oriental",
+     "categoryName": "한의원",
+     "detail": {
+      "question": "허리·관절 통증 치료 잘하는 한의원은?",
+      "questionSlug": "oriental-medicine-clinics-back-joint-pain-ko",
+      "mentions": 1,
+      "trials": 8,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "2bd9d352-4ee1-433f-9723-bc24f7d972ac",
+     "slug": "튼튼마디한의원-광진점",
+     "name": "튼튼마디한의원 광진점",
+     "categoryKey": "services-health-oriental",
+     "categoryName": "한의원",
+     "detail": {
+      "question": "허리·관절 통증 치료 잘하는 한의원은?",
+      "questionSlug": "oriental-medicine-clinics-back-joint-pain-ko",
+      "mentions": 1,
+      "trials": 8,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "f1b517a2-db57-4529-882a-53690b841342",
+     "slug": "튼튼마디한의원-부산서면점",
+     "name": "튼튼마디한의원 부산서면점",
+     "categoryKey": "services-health-oriental",
+     "categoryName": "한의원"
+    },
+    {
+     "id": "ba5b5e0a-611e-4a22-b74f-7f5b0ddc7dfa",
+     "slug": "튼튼머니",
+     "name": "튼튼머니",
+     "categoryKey": "services-fitness-gyms",
+     "categoryName": "헬스장"
+    },
+    {
+     "id": "450f8ea0-8b03-4914-a2b9-0b132f19b168",
+     "slug": "튼튼소아청소년과",
+     "name": "튼튼소아청소년과",
+     "categoryKey": "services-health-pediatrics",
+     "categoryName": "소아과"
+    },
+    {
+     "id": "bcebf359-c45e-4aeb-aa55-6f4efc6e575c",
+     "slug": "튼튼아이태권도장",
+     "name": "튼튼아이태권도장",
+     "categoryKey": "services-fitness-martial-arts",
+     "categoryName": "태권도장 및 무술 도장"
+    },
+    {
+     "id": "07e4aec2-d9ac-4b66-98d5-19011d1612bf",
+     "slug": "튼튼이어린이치과",
+     "name": "튼튼이어린이치과",
+     "categoryKey": "services-health-dental",
+     "categoryName": "치과"
+    },
+    {
+     "id": "85c7484a-6463-4cf2-9cfe-d769276661d7",
+     "slug": "튼튼지붕공사",
+     "name": "튼튼지붕공사",
+     "categoryKey": "services-home-roofing",
+     "categoryName": "지붕 공사업체"
+    },
+    {
+     "id": "ac4d64f5-eec1-409b-b7cb-e22e00f2b826",
+     "slug": "튼튼한방문간호센터",
+     "name": "튼튼한방문간호센터",
+     "categoryKey": "services-care-homecare",
+     "categoryName": "방문요양 및 간병 서비스"
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "플로라",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "92de0636-738f-40fb-bb74-14ae3ac1ed49",
+     "slug": "플로라",
+     "name": "플로라",
+     "categoryKey": "services-events-florists",
+     "categoryName": "꽃집",
+     "detail": {
+      "question": "가장 믿고 주문할 수 있는 꽃집은?",
+      "questionSlug": "florists-popular-trusted-ko",
+      "mentions": 3,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "955e23de-12f1-45f5-92eb-eab54c268806",
+     "slug": "플로라운지",
+     "name": "플로라운지",
+     "categoryKey": "services-events-florists",
+     "categoryName": "꽃집",
+     "detail": {
+      "question": "꽃 정기구독 서비스 추천해 줘",
+      "questionSlug": "events-florists-best-flower-subscription",
+      "mentions": 8,
+      "trials": 26,
+      "questionCount": 6
+     }
+    },
+    {
+     "id": "a1a5028e-7c37-4ffe-8a27-3285e4275e14",
+     "slug": "플로라노-꽃-정기구독-서비스",
+     "name": "플로라노 꽃 정기구독 서비스",
+     "categoryKey": "services-events-florists",
+     "categoryName": "꽃집",
+     "detail": {
+      "question": "꽃 정기구독 서비스 추천해 줘",
+      "questionSlug": "events-florists-best-flower-subscription",
+      "mentions": 11,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "b7ec639a-422a-41ef-a896-e54fdc4b971a",
+     "slug": "플로라-산후조리원",
+     "name": "플로라 산후조리원",
+     "categoryKey": "services-care-postpartum",
+     "categoryName": "산후조리원 및 산후도우미",
+     "detail": {
+      "question": "시설 좋은 산후조리원 추천해 줘",
+      "questionSlug": "care-postpartum-best-general",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "e120e13a-0317-40c2-a900-32979a1b4304",
+     "slug": "플로라노-florano",
+     "name": "플로라노 (Florano)",
+     "categoryKey": "services-events-florists",
+     "categoryName": "꽃집",
+     "detail": {
+      "question": "꽃 정기구독 서비스 추천해 줘",
+      "questionSlug": "events-florists-best-flower-subscription",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "4a11f359-4973-4533-a4b8-41732894ac3e",
+     "slug": "플로라바이시아",
+     "name": "플로라바이시아",
+     "categoryKey": "services-events-florists",
+     "categoryName": "꽃집"
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "숲속",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "de7cfa36-a261-4d6e-baa3-b26ea6871f25",
+     "slug": "숲속의정원",
+     "name": "숲속의정원",
+     "categoryKey": "places-campsites",
+     "categoryName": "캠핑장 및 글램핑",
+     "detail": {
+      "question": "예약하기 힘든 인기 캠핑장 어디야?",
+      "questionSlug": "campsites-best-general-6",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "9242618d-cef9-4ce3-905d-9faf943ebf35",
+     "slug": "숲속의쉼터-키즈",
+     "name": "숲속의쉼터 키즈",
+     "categoryKey": "places-campsites",
+     "categoryName": "캠핑장 및 글램핑",
+     "detail": {
+      "question": "아이들 놀거리 많은 캠핑장 추천해 줘",
+      "questionSlug": "campsites-best-general-2",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    }
+   ],
+   "hasMore": false
   }
  ]
 }

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AlleyView } from "@/components/AlleyView";
-import { findSaved, nextNames, savedAlleys } from "@/lib/server.ts";
+import { countWord, findSaved, nextNames, savedAlleys, shopsWeek } from "@/lib/server.ts";
 import { normalizeName } from "@/lib/signs.ts";
 import { alleyPath } from "@/lib/links.ts";
 import { preview } from "@/lib/preview.ts";
@@ -45,5 +45,5 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function AlleyPage(props: Props) {
   const name = await readName(props);
-  return <AlleyView key={name} name={name} alley={findSaved(name) ?? null} examples={nextNames(name)} />;
+  return <AlleyView key={name} name={name} alley={findSaved(name) ?? null} examples={nextNames(name)} words={countWord(name)} wordsWeek={shopsWeek} />;
 }

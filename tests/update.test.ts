@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { GenRankError } from "../lib/genrank.ts";
 import type { Alley, Sign } from "../lib/signs.ts";
-import { updateAlleys, type Saved } from "../lib/update.ts";
+import { updateAlleys, updateShops, type Saved } from "../lib/update.ts";
 
 const signs = (count: number): Sign[] =>
   Array.from({ length: count }, (_, i) => ({ id: `s${i}`, slug: `s${i}`, name: `가게${i}`, categoryKey: "services-hair", categoryName: "미용실" }));
@@ -63,4 +63,25 @@ test("잠깐의 장애는 다시 시도하고 한도 초과는 바로 멈춘다"
 test("사라진 간판의 질문은 비워 두고 계속한다", async () => {
   const next = await run(["온유"], { signDetail: async () => { throw new GenRankError("missing"); } }).result;
   assert.equal(next?.alleys[0].signs[0].detail, undefined);
+});
+
+test("업종 이름은 새 주에 200개까지 받고, 크게 줄면 거절한다", async () => {
+  const saved = { weekStart: "2026-12-20", trades: [{ key: "a", total: 100, shops: Array.from({ length: 100 }, (_, i): [string, string] => [`가게${i}`, `s${i}`]) }] };
+  const run = (week: string, size: number, keys = ["a"]) => {
+    const offsets: number[] = [];
+    const genrank = {
+      latestWeek: async () => week,
+      namesOfTrade: async (_key: string, _week: string, offset: number) => {
+        offsets.push(offset);
+        return { total: 517, shops: Array.from({ length: size }, (_, i): [string, string] => [`${offset + i}`, `${offset + i}`]) };
+      },
+    };
+    return { offsets, result: updateShops({ keys, saved, genrank, sleep: async () => {} }) };
+  };
+  assert.equal(await run("2026-12-20", 100).result, null);
+  const next = run("2026-12-27", 100);
+  assert.equal((await next.result)?.trades[0].shops.length, 200);
+  assert.deepEqual(next.offsets, [0, 100]);
+  assert.equal((await run("2026-12-20", 100, ["a", "b"]).result)?.trades.length, 2);
+  await assert.rejects(run("2026-12-27", 10).result, /크게 줄었습니다/);
 });

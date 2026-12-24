@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { AlleyView } from "@/components/AlleyView";
-import { findSaved, nextNames } from "@/lib/server.ts";
+import { countWord, findSaved, headline, nextNames, shopsWeek } from "@/lib/server.ts";
 import { preview } from "@/lib/preview.ts";
 
 const FIRST_NAME = "온유";
@@ -16,5 +16,5 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  return <AlleyView name={FIRST_NAME} alley={findSaved(FIRST_NAME) ?? null} examples={nextNames(FIRST_NAME)} />;
+  return <AlleyView name={FIRST_NAME} alley={findSaved(FIRST_NAME) ?? null} examples={nextNames(FIRST_NAME)} words={countWord(FIRST_NAME)} wordsWeek={shopsWeek} finding={headline} />;
 }

@@ -1,8 +1,10 @@
 /** GenRank API v2 호출. 서버와 주간 작업에서만 쓴다. 키는 오류나 기록에 남기지 않는다. */
+import type { Shop } from "./words.ts";
 import { pickSigns, SEARCH_LIMIT, type Alley, type SearchEntity, type SignDetail } from "./signs.ts";
 
 const BASE = "https://www.genrank.com/api/v2";
 const TIMEOUT_MS = 8000;
+export const PAGE_LIMIT = 100;
 /** 이보다 오래 기다려야 하면 다시 시도하지 않고 사용자에게 알린다. */
 const MAX_WAIT_SECONDS = 5;
 
@@ -83,6 +85,13 @@ export function createGenRank({ key, fetch: send = fetch, sleep = (ms) => new Pr
       const query = new URLSearchParams({ q: name, language: "ko", limit: String(SEARCH_LIMIT) });
       const entities: SearchEntity[] = (await get(`/entities/search?${query}`)).entities;
       return { name, weekStart, signs: pickSigns(name, entities), hasMore: entities.length >= SEARCH_LIMIT };
+    },
+
+    /** 한 업종에서 그 주에 AI 답변에 나온 이름. 한 번에 100개까지 받는다. */
+    async namesOfTrade(key: string, week: string, offset: number): Promise<{ total: number; shops: Shop[] }> {
+      const query = new URLSearchParams({ language: "ko", week, limit: String(PAGE_LIMIT), offset: String(offset) });
+      const { total, rankings } = await get(`/categories/${encodeURIComponent(key)}/rankings?${query}`);
+      return { total, shops: (rankings as { name: string; slug: string }[]).map(({ name, slug }) => [name, slug]) };
     },
 
     /** 가장 많이 나온 질문 하나를 고른다. 최근 언급이 사라졌으면 null. */

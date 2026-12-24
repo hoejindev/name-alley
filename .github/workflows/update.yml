@@ -23,7 +23,7 @@ jobs:
         env:
           GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
       - id: changed
-        run: git diff --quiet -- data/alleys.json || echo "yes=1" >> "$GITHUB_OUTPUT"
+        run: git diff --quiet -- data/alleys.json data/shops.json || echo "yes=1" >> "$GITHUB_OUTPUT"
       # 자동 커밋은 점검 작업을 부르지 않으므로 올리기 전에 여기서 점검한다.
       - if: steps.changed.outputs.yes
         run: npm run build && npm run typecheck && npm test
@@ -35,6 +35,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "주간 골목 데이터 갱신" -- data/alleys.json
+          git commit -m "주간 골목 데이터 갱신" -- data/alleys.json data/shops.json
           git pull --rebase
           git push

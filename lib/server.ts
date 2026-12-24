@@ -1,9 +1,11 @@
 import "server-only";
 import { unstable_cache } from "next/cache";
 import saved from "../data/alleys.json";
+import shops from "../data/shops.json";
 import { createGenRank, GenRankError, type FailureKind } from "./genrank.ts";
 import { createLimiter } from "./limit.ts";
 import type { Alley } from "./signs.ts";
+import { createCounter, leanOf, wordsOfTrade, type Shops, type WordReport, type WordUse } from "./words.ts";
 
 const genrank = createGenRank({ key: process.env.GENRANK_API_KEY });
 const DAY = 86_400;
@@ -19,6 +21,27 @@ const detailOfWeek = unstable_cache((id: string, _week: string) => genrank.signD
 
 export const savedAlleys: Alley[] = saved.alleys;
 export const savedWeek: string = saved.weekStart;
+
+export const shopsWeek: string = shops.weekStart;
+export const countWord = createCounter(shops as unknown as Shops);
+
+const words = saved.alleys.map((alley) => alley.name);
+export const wordsIn = (trade: string) => wordsOfTrade(trade, words, countWord);
+
+export type Finding = { report: WordReport; lean: WordUse };
+/** 한 업종에 유난히 몰린 말. 많이 모인 차례. */
+export const findings: Finding[] = words
+  .flatMap((word) => {
+    const report = countWord(word);
+    const lean = leanOf(report);
+    return lean ? [{ report, lean }] : [];
+  })
+  .sort((a, b) => b.lean.count - a.lean.count);
+
+/** 첫 화면에 보여 줄 발견. 예비 사장이 쉽게 떠올리지만 뜻밖의 업종에 모인 말부터 고른다. */
+const SURPRISES = ["하늘", "엔젤", "밝은", "소리"];
+export const headline: Finding | undefined =
+  SURPRISES.flatMap((word) => findings.find((item) => item.report.word === word) ?? [])[0] ?? findings[0];
 
 /** 페이지마다 다음 차례의 이름을 보여 줘, 모든 이름이 링크로 이어지게 한다. */
 export function nextNames(name: string, count = 12): string[] {

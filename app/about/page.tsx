@@ -4,6 +4,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { genrankHome, REPOSITORY } from "@/lib/links.ts";
 import { preview } from "@/lib/preview.ts";
 import { savedWeek } from "@/lib/server.ts";
+import { TRADE_NAMES } from "@/lib/words.ts";
 
 const title = "간판을 거는 방법 | 이름 골목";
 const description = "이름 골목이 어떤 데이터로 간판을 걸고, 무엇을 세고, 무엇은 알 수 없는지 적었습니다.";
@@ -43,6 +44,19 @@ export default function About() {
           “9개 업종”과 “같은 미용실 1곳”은 걸린 간판을 이름 골목이 직접 센 값이에요. GenRank가 발표한 값이 아닙니다. 간판을 누르면 나오는
           질문과 “답변 3번 중 1번”은 GenRank의 기록이고, 원본으로 가는 링크를 함께 둡니다.
         </p>
+      </section>
+      <section className="prose" id="words">
+        <h2>말마다 모인 업종</h2>
+        <p>
+          “하늘은 장례에 모여 있다” 같은 <Link href="/words">발견</Link>은 {TRADE_NAMES.length}개 업종에서 AI 답변에 나온 이름을 업종마다 200개까지 모아 직접
+          센 값이에요.
+        </p>
+        <ul>
+          <li>이름의 앞이 아니어도 그 말이 들어 있으면 세요. “마음사랑”은 “사랑”에도 들어가요.</li>
+          <li>지점만 다른 가게는 하나로 세요. 이름만 보고 가리기 때문에 틀릴 수 있어요.</li>
+          <li>뜻이 다른데 글자만 겹치는 말은 아는 대로 뺐어요. “사랑니”는 “사랑”으로 세지 않아요.</li>
+          <li>모든 업종을 다 본 것은 아니에요. 살펴본 업종 안에서의 이야기예요.</li>
+        </ul>
       </section>
       <section className="prose">
         <h2>알 수 없는 것</h2>

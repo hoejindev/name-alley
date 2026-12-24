@@ -11,6 +11,9 @@ export function SiteFooter({ weekStart }: { weekStart?: string }) {
         아닙니다.
       </p>
       <nav aria-label="안내">
+        <Link href="/words" prefetch={false}>
+          이번 주 발견
+        </Link>
         <Link href="/names" prefetch={false}>
           이름 모음
         </Link>

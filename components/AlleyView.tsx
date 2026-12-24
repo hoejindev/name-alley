@@ -8,8 +8,11 @@ import { countTrades, normalizeName, type Alley, type Sign, type SignDetail } fr
 import { alleyPath, entityLink, questionLink } from "@/lib/links.ts";
 import { josa, signText, weekLabel } from "@/lib/text.ts";
 import { isSameTrade, TRADES, type TradeLabel } from "@/lib/trades.ts";
+import type { WordReport, WordUse } from "@/lib/words.ts";
 import { Compare } from "./Compare";
 import { Pick } from "./Pick";
+import { FindingStrip } from "./FindingStrip";
+import { WordStory } from "./WordStory";
 import { SiteFooter } from "./SiteFooter";
 import { DarkStreet, Street } from "./Street";
 import { failureText, useLoaded } from "./useLoaded";
@@ -25,7 +28,16 @@ function remember(key: string, value: string) {
   }
 }
 
-export function AlleyView({ name, alley, examples }: { name: string; alley: Alley | null; examples: string[] }) {
+type Props = {
+  name: string;
+  alley: Alley | null;
+  examples: string[];
+  words: WordReport;
+  wordsWeek: string;
+  finding?: { report: WordReport; lean: WordUse };
+};
+
+export function AlleyView({ name, alley, examples, words, wordsWeek, finding }: Props) {
   const router = useRouter();
   const [trade, setTrade] = useState<TradeLabel>("미용실");
   const [input, setInput] = useState(name);
@@ -104,6 +116,7 @@ export function AlleyView({ name, alley, examples }: { name: string; alley: Alle
           )}
         </form>
       </header>
+      {finding && <FindingStrip finding={finding} />}
 
       {loaded.state === "loading" && (
         <DarkStreet message={loaded.slow ? "조금 오래 걸리네요. 골목을 계속 밝히는 중이에요." : "골목을 밝히는 중이에요."} />
@@ -123,6 +136,7 @@ export function AlleyView({ name, alley, examples }: { name: string; alley: Alle
         <Ready alley={loaded.value} trade={trade} selected={selected} onSelect={setSelected} />
       )}
 
+      <WordStory report={words} trade={trade} weekStart={wordsWeek} />
       <Compare
         current={name}
         currentAlley={loaded.state === "ready" ? loaded.value : null}
