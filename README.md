@@ -1,27 +1,67 @@
 # 이름 골목
 
-간판 맡기기 전에, 그 이름이 이미 걸린 골목을 걸어 보세요.
+**간판 맡기기 전에, 그 이름이 이미 걸린 골목을 걸어 보세요.** → [name-alley.vercel.app](https://name-alley.vercel.app)
 
-가게 이름을 정하는 예비 사장이 이름을 넣으면, AI 답변에 같은 이름으로 나온 업체들의 간판을 골목으로 보여 주는 서비스입니다. 지금 만드는 중입니다.
+![온유 골목. 밤 골목 가운데에 내 간판 "온유"가 켜져 있고 양옆에 같은 이름으로 시작하는 가게들이 서 있다](https://name-alley.vercel.app/api/picture?name=%EC%98%A8%EC%9C%A0)
 
-데이터 출처: [GenRank.com](https://www.genrank.com)
+가게 이름을 정하는 예비 사장이 간판을 맡기기 직전에 여는 서비스입니다. 생각해 둔 이름을 넣으면, AI 답변에 같은 이름으로 나온 가게들의 간판이 골목으로 이어지고 그 끝에 내 간판이 켜집니다.
+
+## 할 수 있는 일
+
+- **골목 걷기**: 같은 이름이 어떤 업종의 간판에 걸려 있는지 봅니다. 간판을 누르면 누군가 AI에게 무엇을 물었을 때 그 가게가 나왔는지 보여 줍니다.
+- **나란히 놓기**: 후보 이름을 세 개까지 견줍니다.
+- **정하기**: 고른 이름을 복사해 KIPRIS 상표 검색으로 가고, 내 간판이 걸린 골목을 그림으로 저장해 간판 업체에 보냅니다.
+
+순위나 점수는 매기지 않습니다. 간판을 거는 기준과 알 수 없는 것은 [간판을 거는 방법](https://name-alley.vercel.app/about)에 적었습니다.
+
+## 데이터
+
+모든 간판은 [GenRank.com](https://www.genrank.com) API v2에서 받습니다. 업종 수와 같은 업종의 가게 수는 이름 골목이 직접 센 값입니다.
+
+| API 경로 | 쓰는 곳 |
+|---|---|
+| `GET /api/v2/runs` | 측정이 끝난 가장 최근 주 |
+| `GET /api/v2/entities/search` | 이름으로 시작하는 가게와 업종 |
+| `GET /api/v2/entities/{id}/overview` | 그 가게가 나온 질문과 횟수 |
+
+- 미리 만든 이름([names.json](data/names.json))은 GitHub Actions가 매주 받아 [alleys.json](data/alleys.json)에 저장합니다. GenRank가 멈춰도 이 골목들은 열립니다. 비었거나 크게 줄어든 응답은 저장하지 않습니다.
+- 다른 이름은 넣을 때 서버가 받아 한 주 동안 저장합니다. 한 사람이 1분에 20번까지 찾을 수 있습니다.
 
 ## 실행
 
-Node.js 22 이상이 필요합니다.
+Node.js 22 이상과 [GenRank API 키](https://www.genrank.com)가 필요합니다.
 
 ```bash
 npm install
+```
+
+```bash
+cp .env.example .env.local
+```
+
+`.env.local`에 키를 넣고 실행합니다. 키 없이도 미리 만든 골목은 볼 수 있습니다.
+
+```bash
 npm run dev
 ```
 
-API 키는 `.env.example`을 `.env.local`로 복사해 넣습니다. 키는 서버에서만 쓰며 저장소에 올리지 않습니다.
+| 명령 | 하는 일 |
+|---|---|
+| `npm test` | 단위 시험 |
+| `npm run typecheck` | 형식 검사 |
+| `npm run build` | 배포용 빌드 |
+| `npm run check:keys -- --built` | 저장소와 빌드 결과에 API 키가 섞였는지 검사 |
+| `npm run data` | 미리 만든 골목을 새 측정으로 갱신 |
 
-## 점검
+키는 서버와 GitHub Actions에서만 씁니다. 브라우저로 보내지 않고 저장소에 올리지 않습니다.
 
-```bash
-npm run build
-npm run typecheck
-npm test
-npm run check:keys -- --built
-```
+## 코드
+
+| 위치 | 내용 |
+|---|---|
+| [lib/signs.ts](lib/signs.ts) | 어떤 이름을 간판으로 걸지 고르는 기준 |
+| [lib/genrank.ts](lib/genrank.ts) | GenRank 호출, 재시도, 오류 구분 |
+| [lib/update.ts](lib/update.ts) | 주간 갱신과 이상한 응답 거르기 |
+| [components/Building.tsx](components/Building.tsx) | 화면과 저장용 그림이 함께 쓰는 건물 |
+
+Next.js로 만들었고, 글꼴은 [Fontsource](https://fontsource.org)의 공개 글꼴을 씁니다.
