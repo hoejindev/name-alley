@@ -3,63 +3,31 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type FormEvent } from "react";
+import { addCandidate, parseCandidates, shownNames } from "@/lib/candidates.ts";
 import { countTrades, normalizeName, type Alley, type Sign, type SignDetail } from "@/lib/signs.ts";
-import { josa, signText, waitLabel, weekLabel } from "@/lib/text.ts";
+import { josa, signText, weekLabel } from "@/lib/text.ts";
 import { isSameTrade, TRADES, type TradeLabel } from "@/lib/trades.ts";
+import { Compare } from "./Compare";
+import { Pick } from "./Pick";
 import { DarkStreet, Street } from "./Street";
-
-type Failure = { error: string; retryAfterSeconds: number | null };
-type Loaded<T> = { state: "loading"; slow: boolean } | { state: "ready"; value: T } | ({ state: "failed" } & Failure);
+import { failureText, useLoaded } from "./useLoaded";
 
 const TRADE_KEY = "name-alley:trade";
-const SLOW_MS = 3000;
+const CANDIDATES_KEY = "name-alley:candidates";
 
-async function request<T>(url: string, signal: AbortSignal): Promise<T> {
-  const response = await fetch(url, { signal }).catch((cause) => {
-    if (signal.aborted) throw cause;
-    throw { error: "offline", retryAfterSeconds: null } satisfies Failure;
-  });
-  const body = await response.json().catch(() => null);
-  if (response.ok && body) return body as T;
-  throw { error: body?.error ?? "down", retryAfterSeconds: body?.retryAfterSeconds ?? null } satisfies Failure;
-}
-
-/** url이 null이면 부르지 않고 initial을 그대로 쓴다. */
-function useLoaded<T>(url: string | null, initial: T | null, attempt: number): Loaded<T> {
-  const [result, setResult] = useState<{ url: string | null; attempt: number; loaded: Loaded<T> } | null>(null);
-  useEffect(() => {
-    if (!url) return;
-    const abort = new AbortController();
-    const put = (loaded: Loaded<T>) => {
-      if (!abort.signal.aborted) setResult({ url, attempt, loaded });
-    };
-    const slow = setTimeout(() => put({ state: "loading", slow: true }), SLOW_MS);
-    request<T>(url, abort.signal)
-      .then((value) => put({ state: "ready", value }))
-      .catch((failure: Failure) => put({ state: "failed", ...failure }))
-      .finally(() => clearTimeout(slow));
-    return () => {
-      clearTimeout(slow);
-      abort.abort();
-    };
-  }, [url, attempt]);
-  if (initial) return { state: "ready", value: initial };
-  return result && result.url === url && result.attempt === attempt ? result.loaded : { state: "loading", slow: false };
-}
-
-function failureText({ error, retryAfterSeconds }: Failure): string {
-  const when = retryAfterSeconds ? `${waitLabel(retryAfterSeconds)} 뒤에` : "잠시 뒤에";
-  if (error === "quota") return `새 이름을 찾아볼 수 있는 횟수를 다 썼어요. ${when} 다시 열려요. 아래의 다른 골목은 지금도 걸을 수 있어요.`;
-  if (error === "busy") return `지금 골목을 찾는 사람이 많아요. ${when} 다시 눌러 주세요.`;
-  if (error === "offline") return "인터넷 연결을 확인하고 다시 눌러 주세요.";
-  if (error === "missing") return "이 이름의 기록을 찾지 못했어요.";
-  return `지금은 자료를 받아 오지 못했어요. ${when} 다시 눌러 주세요.`;
+function remember(key: string, value: string) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    // 저장소를 막아 둔 브라우저에서는 이번 화면에서만 쓴다.
+  }
 }
 
 export function AlleyView({ name, alley, examples }: { name: string; alley: Alley | null; examples: string[] }) {
   const router = useRouter();
   const [trade, setTrade] = useState<TradeLabel>("미용실");
   const [input, setInput] = useState(name);
+  const [candidates, setCandidates] = useState<string[]>([]);
   const [invalid, setInvalid] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const [selected, setSelected] = useState<Sign | null>(null);
@@ -69,6 +37,7 @@ export function AlleyView({ name, alley, examples }: { name: string; alley: Alle
     try {
       const stored = TRADES.find((item) => item.label === localStorage.getItem(TRADE_KEY));
       if (stored) setTrade(stored.label);
+      setCandidates(parseCandidates(localStorage.getItem(CANDIDATES_KEY)));
     } catch {
       // 저장소를 막아 둔 브라우저에서는 기본 업종을 쓴다.
     }
@@ -76,11 +45,12 @@ export function AlleyView({ name, alley, examples }: { name: string; alley: Alle
 
   function changeTrade(label: TradeLabel) {
     setTrade(label);
-    try {
-      localStorage.setItem(TRADE_KEY, label);
-    } catch {
-      // 저장하지 못해도 이번 화면에서는 그대로 쓸 수 있다.
-    }
+    remember(TRADE_KEY, label);
+  }
+
+  function changeCandidates(names: string[]) {
+    setCandidates(names);
+    remember(CANDIDATES_KEY, JSON.stringify(names));
   }
 
   function submit(event: FormEvent) {
@@ -90,7 +60,10 @@ export function AlleyView({ name, alley, examples }: { name: string; alley: Alle
     if (!next) return;
     setSelected(null);
     if (next === name) setAttempt((count) => count + 1);
-    else router.push(`/alley/${encodeURIComponent(next)}`);
+    else {
+      changeCandidates(addCandidate(candidates, next));
+      router.push(`/alley/${encodeURIComponent(next)}`);
+    }
   }
 
   return (
@@ -147,6 +120,16 @@ export function AlleyView({ name, alley, examples }: { name: string; alley: Alle
       {loaded.state === "ready" && (
         <Ready alley={loaded.value} trade={trade} selected={selected} onSelect={setSelected} />
       )}
+
+      <Compare
+        current={name}
+        currentAlley={loaded.state === "ready" ? loaded.value : null}
+        names={shownNames(name, candidates)}
+        trade={trade}
+        onAdd={(added) => changeCandidates(addCandidate(shownNames(name, candidates), added))}
+        onRemove={(removed) => changeCandidates(candidates.filter((item) => item !== removed))}
+      />
+      {loaded.state === "ready" && <Pick name={name} />}
 
       <nav className="others" aria-label="다른 이름 골목">
         <h2>다른 이름 골목</h2>

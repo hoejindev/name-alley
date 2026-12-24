@@ -17,6 +17,10 @@ const BOARDS = [
   { background: "#6b3427", color: "#f5dfb8", font: "Song Myung" },
 ];
 
+export function boardOf(sign: Sign, index: number) {
+  return BOARDS[(index * 3 + sign.name.length) % BOARDS.length];
+}
+
 type Props = {
   name: string;
   trade: string;
@@ -77,7 +81,7 @@ export function Street({ name, trade, signs, selectedId, onSelect }: Props) {
 
 function Shop({ sign, index, selected, onSelect }: { sign: Sign; index: number; selected: boolean; onSelect: Props["onSelect"] }) {
   const text = signText(sign.name);
-  const board = BOARDS[(index * 3 + sign.name.length) % BOARDS.length];
+  const board = boardOf(sign, index);
   const vertical = text.length <= 5 && index % 3 === 2;
   const fontSize = text.length > 14 ? 18 : text.length > 8 ? 22 : 25;
   // 띄어쓰기 없는 가장 긴 말이 한 줄에 들어가는 너비
