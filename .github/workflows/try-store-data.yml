@@ -1,0 +1,13 @@
+name: 상가 데이터 시험
+on:
+  push:
+    branches: [try/store-data]
+permissions:
+  contents: read
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/try_store_data.py
