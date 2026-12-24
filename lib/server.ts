@@ -2,6 +2,7 @@ import "server-only";
 import { unstable_cache } from "next/cache";
 import saved from "../data/alleys.json";
 import { createGenRank, GenRankError, type FailureKind } from "./genrank.ts";
+import { createLimiter } from "./limit.ts";
 import type { Alley } from "./signs.ts";
 
 const genrank = createGenRank({ key: process.env.GENRANK_API_KEY });
@@ -17,6 +18,7 @@ const detailOfWeek = unstable_cache((id: string, _week: string) => genrank.signD
 });
 
 export const savedAlleys: Alley[] = saved.alleys;
+export const savedWeek: string = saved.weekStart;
 
 /** 페이지마다 다음 차례의 이름을 보여 줘, 모든 이름이 링크로 이어지게 한다. */
 export function nextNames(name: string, count = 12): string[] {
@@ -46,6 +48,20 @@ export function failure(error: unknown): Response {
   return Response.json(
     { error: known.kind === "config" ? "down" : known.kind, retryAfterSeconds: known.retryAfterSeconds },
     { status: STATUS[known.kind], headers: { "Cache-Control": "no-store" } },
+  );
+}
+
+/** 분당 30회인 GenRank 한도를 한 사람이 다 쓰지 못하게 한다. */
+const limiter = createLimiter({ max: 20 });
+
+/** 너무 빠르게 요청한 사람에게 보낼 응답. 받아도 되면 null. 미리 만든 이름에는 쓰지 않는다. */
+export function tooFast(request: Request): Response | null {
+  const visitor = request.headers.get("x-forwarded-for")?.split(",")[0].trim() || "unknown";
+  const retryAfterSeconds = limiter(visitor);
+  if (retryAfterSeconds === null) return null;
+  return Response.json(
+    { error: "too_fast", retryAfterSeconds },
+    { status: 429, headers: { "Cache-Control": "no-store", "Retry-After": String(retryAfterSeconds) } },
   );
 }
 

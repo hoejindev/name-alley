@@ -67,11 +67,32 @@ section { padding: 26px 20px; }
 .others { padding: 26px 20px; }
 .others ul { display: flex; flex-wrap: wrap; gap: 0 20px; padding: 0; list-style: none; }
 .others a { display: inline-block; padding: 9px 0; font: 21px "Do Hyeon", sans-serif; }
+.others .all { font: inherit; text-decoration: underline; }
+.list { margin-top: 14px; }
+.list summary { min-height: 44px; padding: 9px 0; cursor: pointer; }
+.list ul, .names ul { padding: 0; list-style: none; }
+.list li { padding: 10px 0; border-top: 1px solid var(--line); }
+.list small { margin-left: 6px; }
+.list li p { font-size: 15px; }
+.names { padding: 14px 20px; }
+.names h2 { padding-bottom: 6px; }
+.names a { display: grid; grid-template-columns: 5.4em 1fr auto; gap: 12px; align-items: center; min-height: 56px; padding: 8px 0; border-top: 1px solid var(--line); text-decoration: none; }
+.names a:hover strong { text-decoration: underline; }
+.names strong { font: 400 22px/1.2 "Do Hyeon", sans-serif; }
+.names .chips { margin: 0; }
+.names small { font-size: 15px; }
+.prose { max-width: 720px; padding: 18px 20px; }
+.prose p, .prose ul { margin-top: 8px; }
+.prose ul { padding-left: 1.2em; }
+.prose li + li { margin-top: 6px; }
+footer nav { display: flex; gap: 20px; margin-top: 8px; }
+footer nav a { padding: 9px 0; }
 footer { padding: 20px; border-top: 1px solid var(--line); font-size: 15px; }
 
 @media (min-width: 760px) {
   header { padding-top: 34px; }
   h1 { font-size: 42px; }
+  .names ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
   .row { height: 430px; }
 }
 @media (prefers-reduced-motion: no-preference) {

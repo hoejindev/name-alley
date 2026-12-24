@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { MAX_CANDIDATES } from "@/lib/candidates.ts";
+import { alleyPath } from "@/lib/links.ts";
 import { boardOf } from "@/lib/look.ts";
 import { countTrades, normalizeName, type Alley } from "@/lib/signs.ts";
 import { isSameTrade, type TradeLabel } from "@/lib/trades.ts";
@@ -78,7 +79,7 @@ function Candidate({ name, trade, onRemove }: { name: string; trade: TradeLabel;
   return (
     <li>
       <strong>
-        <Link href={`/alley/${encodeURIComponent(name)}`} prefetch={false}>
+        <Link href={alleyPath(name)} prefetch={false}>
           {name}
         </Link>
       </strong>

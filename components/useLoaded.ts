@@ -45,6 +45,7 @@ export function failureText({ error, retryAfterSeconds }: Failure): string {
   const when = retryAfterSeconds ? `${waitLabel(retryAfterSeconds)} 뒤에` : "잠시 뒤에";
   if (error === "quota") return `새 이름을 찾아볼 수 있는 횟수를 다 썼어요. ${when} 다시 열려요. 아래의 다른 골목은 지금도 걸을 수 있어요.`;
   if (error === "busy") return `지금 골목을 찾는 사람이 많아요. ${when} 다시 눌러 주세요.`;
+  if (error === "too_fast") return `너무 빠르게 찾고 있어요. ${when} 다시 눌러 주세요.`;
   if (error === "offline") return "인터넷 연결을 확인하고 다시 눌러 주세요.";
   if (error === "missing") return "이 이름의 기록을 찾지 못했어요.";
   return `지금은 자료를 받아 오지 못했어요. ${when} 다시 눌러 주세요.`;

@@ -5,10 +5,12 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { addCandidate, parseCandidates, shownNames } from "@/lib/candidates.ts";
 import { countTrades, normalizeName, type Alley, type Sign, type SignDetail } from "@/lib/signs.ts";
-import { josa, signText, weekLabel } from "@/lib/text.ts";
+import { alleyPath, entityLink, questionLink } from "@/lib/links.ts";
+import { josa, signText } from "@/lib/text.ts";
 import { isSameTrade, TRADES, type TradeLabel } from "@/lib/trades.ts";
 import { Compare } from "./Compare";
 import { Pick } from "./Pick";
+import { SiteFooter } from "./SiteFooter";
 import { DarkStreet, Street } from "./Street";
 import { failureText, useLoaded } from "./useLoaded";
 
@@ -62,7 +64,7 @@ export function AlleyView({ name, alley, examples }: { name: string; alley: Alle
     if (next === name) setAttempt((count) => count + 1);
     else {
       changeCandidates(addCandidate(candidates, next));
-      router.push(`/alley/${encodeURIComponent(next)}`);
+      router.push(alleyPath(next));
     }
   }
 
@@ -136,19 +138,18 @@ export function AlleyView({ name, alley, examples }: { name: string; alley: Alle
         <ul>
           {examples.map((example) => (
             <li key={example}>
-              <Link href={`/alley/${encodeURIComponent(example)}`} prefetch={false}>
+              <Link href={alleyPath(example)} prefetch={false}>
                 {example}
               </Link>
             </li>
           ))}
         </ul>
+        <Link className="all" href="/names" prefetch={false}>
+          이름 모음 전체 보기
+        </Link>
       </nav>
 
-      <footer>
-        출처: <a href="https://www.genrank.com/ko-kr">GenRank.com</a>
-        {loaded.state === "ready" && `, ${weekLabel(loaded.value.weekStart)}`}. 최근 4주 동안 AI 답변에 나온 이름 가운데 확인된 간판만 걸었습니다.
-        품질이나 판매 순위가 아닙니다.
-      </footer>
+      <SiteFooter weekStart={loaded.state === "ready" ? loaded.value.weekStart : undefined} />
     </main>
   );
 }
@@ -171,6 +172,7 @@ function Ready({ alley, trade, selected, onSelect }: { alley: Alley; trade: Trad
               업종 수는 이름 골목이 직접 센 값입니다.
               {alley.hasMore && " 한 번에 찾아볼 수 있는 이름이 20개라, 걸리지 않은 간판이 더 있을 수 있어요."}
             </p>
+            <SignList signs={signs} />
           </>
         ) : (
           <>
@@ -183,6 +185,28 @@ function Ready({ alley, trade, selected, onSelect }: { alley: Alley; trade: Trad
         )}
       </section>
     </>
+  );
+}
+
+/** 골목을 글로 읽는 목록. 접혀 있어도 첫 HTML에 들어 있다. */
+function SignList({ signs }: { signs: Sign[] }) {
+  return (
+    <details className="list">
+      <summary>간판 {signs.length}개를 목록으로 보기</summary>
+      <ul>
+        {signs.map((sign) => (
+          <li key={sign.id}>
+            <a href={entityLink(sign.slug)}>{sign.name}</a> <small>{sign.categoryName}</small>
+            {sign.detail && (
+              <p>
+                질문: <a href={questionLink(sign.detail.questionSlug)}>{sign.detail.question}</a>
+              </p>
+            )}
+          </li>
+        ))}
+      </ul>
+      <p className="note">이름과 질문을 누르면 GenRank.com 원본이 열려요.</p>
+    </details>
   );
 }
 
@@ -217,8 +241,8 @@ function Story({ sign }: { sign: Sign }) {
             {loaded.value.questionCount > 1 && ` 이런 질문이 ${loaded.value.questionCount - 1}개 더 있어요.`}
           </p>
           <p className="note">
-            <a href={`https://www.genrank.com/ko-kr/q/${encodeURIComponent(loaded.value.questionSlug)}`}>질문 원본</a>{" "}
-            <a href={`https://www.genrank.com/ko-kr/e/${encodeURIComponent(sign.slug)}`}>이름 원본</a> (GenRank.com)
+            <a href={questionLink(loaded.value.questionSlug)}>질문 원본</a>{" "}
+            <a href={entityLink(sign.slug)}>이름 원본</a> (GenRank.com)
           </p>
         </>
       )}
