@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "week_start": null
+ },
+ "entities": [
+  {
+   "id": "d3d75e69-84a1-4466-80a0-51660964b8a3",
+   "slug": "달빛침향환",
+   "name": "달빛침향환",
+   "type": "건강환 제품",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "76d130e9-a793-40c8-a170-4a611d5b65ed",
+   "slug": "달빛-아래",
+   "name": "달빛 아래",
+   "type": "picture book",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "f8c8f667-27ed-49ec-a327-4c878c715ff3",
+   "slug": "달빛조각사-웹툰",
+   "name": "달빛조각사 (웹툰)",
+   "type": "webtoon",
+   "categories": [
+    {
+     "key": "content-webnovels",
+     "name_ko": "웹소설",
+     "level": 2
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0577,
+    "trials_4w": 52,
+    "mentions_4w": 3,
+    "questions": 2
+   }
+  },
+  {
+   "id": "ba06d78c-d5b5-4ddf-98b9-fff6c8383f5c",
+   "slug": "달빛섬",
+   "name": "달빛섬",
+   "type": "product",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  }
+ ]
+}

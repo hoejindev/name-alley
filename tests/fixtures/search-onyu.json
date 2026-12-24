@@ -1,0 +1,333 @@
+{
+ "meta": {
+  "week_start": null
+ },
+ "entities": [
+  {
+   "id": "ebb3f483-5bf2-460b-9927-67ba03c200ef",
+   "slug": "온유",
+   "name": "온유",
+   "type": "mobile app",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "7b6b169c-1dee-4afb-96a8-cf5050e9e43c",
+   "slug": "온유약국",
+   "name": "온유약국",
+   "type": "retailer",
+   "categories": [
+    {
+     "key": "services-health-hair-transplant",
+     "name_ko": "탈모 및 모발이식 클리닉",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0938,
+    "trials_4w": 32,
+    "mentions_4w": 3,
+    "questions": 3
+   }
+  },
+  {
+   "id": "9fd9d29a-c74c-4472-bb2d-f3fda534dfe6",
+   "slug": "온유-등산-앱",
+   "name": "온유 (등산 앱)",
+   "type": "mobile app",
+   "categories": [
+    {
+     "key": "software-lifestyle-navigation",
+     "name_ko": "지도 및 내비게이션 앱",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "c8997af8-054a-446b-9946-c8cd3c08e300",
+   "slug": "온유-person",
+   "name": "온유 (인물)",
+   "type": "person",
+   "categories": [
+    {
+     "key": "content-music-kpop",
+     "name_ko": "K-Pop",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0769,
+    "trials_4w": 26,
+    "mentions_4w": 2,
+    "questions": 1
+   }
+  },
+  {
+   "id": "8339b0b8-5a14-47fc-8a7d-88d0dda96514",
+   "slug": "온유르네일",
+   "name": "온유르네일",
+   "type": "nail salon",
+   "categories": [
+    {
+     "key": "services-beauty-nails",
+     "name_ko": "네일샵",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "60297b63-de7c-4182-9493-eadb5e53e001",
+   "slug": "온유뷰티-by-베스트스칼프-명동점",
+   "name": "온유뷰티 by 베스트스칼프 명동점",
+   "type": "beauty salon",
+   "categories": [
+    {
+     "key": "services-beauty-lashes",
+     "name_ko": "속눈썹 및 반영구",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "a51f4481-417d-4ee8-841a-af03310266a7",
+   "slug": "온유비즈-공유오피스",
+   "name": "온유비즈 공유오피스",
+   "type": "coworking space",
+   "categories": [
+    {
+     "key": "places-workspaces",
+     "name_ko": "코워킹 스페이스",
+     "level": 2
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "e7233e1c-10c8-4c9e-8927-6c7535de00eb",
+   "slug": "온유성형외과",
+   "name": "온유성형외과",
+   "type": "hospital",
+   "categories": [
+    {
+     "key": "services-health-plastic-body",
+     "name_ko": "가슴 및 체형 성형",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0769,
+    "trials_4w": 26,
+    "mentions_4w": 2,
+    "questions": 1
+   }
+  },
+  {
+   "id": "37cf319a-23c2-460a-b38f-38933ae2a94c",
+   "slug": "온유어-필라테스",
+   "name": "온유어 필라테스",
+   "type": "organization",
+   "categories": [
+    {
+     "key": "services-fitness",
+     "name_ko": "피트니스 및 트레이닝 서비스",
+     "level": 2
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0769,
+    "trials_4w": 26,
+    "mentions_4w": 2,
+    "questions": 1
+   }
+  },
+  {
+   "id": "b260811f-74f5-424e-85b5-e0892d338220",
+   "slug": "온유재스파마사지-상무점",
+   "name": "온유재스파마사지 상무점",
+   "type": "spa and massage business",
+   "categories": [
+    {
+     "key": "services-beauty-spa",
+     "name_ko": "스파 및 마사지",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0769,
+    "trials_4w": 26,
+    "mentions_4w": 2,
+    "questions": 1
+   }
+  },
+  {
+   "id": "e2153ac7-7a68-4cd8-b93b-00dc62f30119",
+   "slug": "온유케어",
+   "name": "온유케어",
+   "type": "organization",
+   "categories": [
+    {
+     "key": "services-care-homecare",
+     "name_ko": "방문요양 및 간병 서비스",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0769,
+    "trials_4w": 26,
+    "mentions_4w": 2,
+    "questions": 1
+   }
+  },
+  {
+   "id": "5a77a1fc-7bb2-47bb-9fa4-7f231e8ad4fc",
+   "slug": "온유한의원",
+   "name": "온유한의원",
+   "type": "clinic",
+   "categories": [
+    {
+     "key": "services-health-oriental",
+     "name_ko": "한의원",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "70746c1f-3524-4257-b5be-d9bbab913061",
+   "slug": "온유-요가-필라테스",
+   "name": "온유 요가 & 필라테스",
+   "type": "studio",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "5529cc04-47ed-409c-badc-241abe9e2df2",
+   "slug": "온유비즈",
+   "name": "온유비즈",
+   "type": "shared office",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "c9e56f95-17e4-455c-9e5d-c11aadab1990",
+   "slug": "온유비즈-place",
+   "name": "온유비즈 (장소)",
+   "type": "shared office",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "67620f75-23bd-4a4c-bd87-85a957647b7e",
+   "slug": "온유요가필라테스-건대",
+   "name": "온유요가필라테스 (건대)",
+   "type": "organization",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "a58f8e6e-9be6-4204-939e-8cb55bbaa084",
+   "slug": "온유재-스파",
+   "name": "온유재 스파",
+   "type": "spa",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "d056d4dc-f3f6-4e6a-b797-b55e8bb8ec74",
+   "slug": "온유케어-모두앤컴퍼니",
+   "name": "온유케어 (모두앤컴퍼니)",
+   "type": "organization",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "efa5b8d1-4cb6-40d7-aa88-236be93aa3d4",
+   "slug": "온유특허법률사무소",
+   "name": "온유특허법률사무소",
+   "type": "patent_law_firm",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "cdead8ba-5510-4ac4-9956-7cbf2610b9e4",
+   "slug": "온유프리",
+   "name": "온유프리",
+   "type": "organization",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "meta": {
+  "week_start": null
+ },
+ "entities": [
+  {
+   "id": "0c74777e-5ef2-4b71-bf71-92ab63c8f685",
+   "slug": "별빛-아래-맹세-판타지-로맨스",
+   "name": "별빛 아래 맹세 (판타지 로맨스)",
+   "type": "television series",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "b62355cb-026d-4f0f-affb-9ec93af3dfd1",
+   "slug": "별빛-청하",
+   "name": "별빛 청하",
+   "type": "sparkling wine",
+   "categories": [
+    {
+     "key": "products-food-spirits",
+     "name_ko": "위스키 및 증류주",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.25,
+    "trials_4w": 8,
+    "mentions_4w": 2,
+    "questions": 1
+   }
+  },
+  {
+   "id": "64fcf9d1-594c-47c3-8f69-702fed287e05",
+   "slug": "별빛-화로대-시리즈",
+   "name": "별빛 화로대 시리즈",
+   "type": "camping fire pit product line",
+   "categories": [
+    {
+     "key": "products-home-grills",
+     "name_ko": "그릴 및 야외 조리기구",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "ce0cf174-a25e-42eb-b161-3c9561ea5a8d",
+   "slug": "별빛정원-수목장",
+   "name": "별빛정원 수목장",
+   "type": "memorial forest",
+   "categories": [
+    {
+     "key": "services-care-funeral",
+     "name_ko": "장례식장 및 상조회사",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "19a40345-6555-47b6-bc33-793052876986",
+   "slug": "별빛추모원",
+   "name": "별빛추모원",
+   "type": "memorial park",
+   "categories": [
+    {
+     "key": "services-care-funeral",
+     "name_ko": "장례식장 및 상조회사",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "c9324fa6-cbe0-428f-9983-c57fc36f8c1a",
+   "slug": "별빛하늘-카라반-캠핑장",
+   "name": "별빛하늘 카라반 캠핑장",
+   "type": "campground",
+   "categories": [
+    {
+     "key": "places-campsites",
+     "name_ko": "캠핑장 및 글램핑",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0769,
+    "trials_4w": 26,
+    "mentions_4w": 2,
+    "questions": 1
+   }
+  },
+  {
+   "id": "95a4ad5c-6aef-4287-a366-2402fdb9af42",
+   "slug": "별빛헤어",
+   "name": "별빛헤어",
+   "type": "organization",
+   "categories": [
+    {
+     "key": "services-beauty-hair",
+     "name_ko": "미용실",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "e4b6599f-f150-4a65-a6ca-399ac5f062ec",
+   "slug": "별빛-기사단",
+   "name": "별빛 기사단",
+   "type": "book series",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "815fa17b-8479-4d29-9c3f-2e53ccfb518b",
+   "slug": "별빛-아래-맹세",
+   "name": "별빛 아래 맹세",
+   "type": "tv series",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "90cc7c25-83e2-4469-b7f8-573d748747af",
+   "slug": "별빛-아래-캠핑",
+   "name": "별빛 아래 캠핑",
+   "type": "activity",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "e0360389-c123-4bc9-9fa7-52cbd1a185bd",
+   "slug": "별빛궁-한옥스테이",
+   "name": "별빛궁 한옥스테이",
+   "type": "hanok accommodation",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "0a0edb2e-8725-4fe6-80be-00b71d44e4bd",
+   "slug": "별빛내린-도림천-생태공예문화-페스타",
+   "name": "별빛내린 도림천 생태공예문화 페스타",
+   "type": "arts and crafts festival",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "665412cd-68e1-4b2c-a029-6c3441adf55b",
+   "slug": "별빛바다-글램핑",
+   "name": "별빛바다 글램핑",
+   "type": "glamping site",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "84508afc-d7ed-4632-8574-607060e8e044",
+   "slug": "별빛사이",
+   "name": "별빛사이",
+   "type": "campground",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "5e03764b-f0ac-4fb0-8e28-674bcf0e6d34",
+   "slug": "별빛상조",
+   "name": "별빛상조",
+   "type": "funeral service company",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "a5c48082-c9a4-4cc8-b664-b2e2f4385a95",
+   "slug": "별빛애견",
+   "name": "별빛애견",
+   "type": "pet grooming salon",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "e856c7ba-a124-4dd6-97b9-eaa87c837fda",
+   "slug": "이-별에-우린",
+   "name": "이 별에 우린",
+   "type": "movie",
+   "categories": [
+    {
+     "key": "content-film-animated",
+     "name_ko": "애니메이션 영화",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.2115,
+    "trials_4w": 52,
+    "mentions_4w": 11,
+    "questions": 2
+   }
+  },
+  {
+   "id": "29c89d6b-7c88-4249-a1f0-7bd482902386",
+   "slug": "pilliviz",
+   "name": "Pilliviz",
+   "type": "health management app",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "9aff8b66-25eb-489d-8b8c-bf30b1847f15",
+   "slug": "퓨얼리피치",
+   "name": "퓨얼리피치",
+   "type": "brand",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "meta": {
+  "week_start": null
+ },
+ "entities": [
+  {
+   "id": "40a08302-1bdd-4e55-9b56-0e3623d4f92c",
+   "slug": "산들래캠핑장",
+   "name": "산들래캠핑장",
+   "type": "campground",
+   "categories": [
+    {
+     "key": "places-campsites",
+     "name_ko": "캠핑장 및 글램핑",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "40ce7829-a7c4-4958-aa09-61ca0bc50339",
+   "slug": "산들부부한의원",
+   "name": "산들부부한의원",
+   "type": "oriental clinic",
+   "categories": [
+    {
+     "key": "services-health-oriental",
+     "name_ko": "한의원",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "42d16689-94bf-4d83-a8ef-c47ab699d1b5",
+   "slug": "산들산들-동물병원",
+   "name": "산들산들 동물병원",
+   "type": "veterinary hospital",
+   "categories": [
+    {
+     "key": "services-pets-vets",
+     "name_ko": "동물병원",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "c465a990-22b9-4cc4-bccd-f21785b5bca4",
+   "slug": "산들산들-유기농-순면-생리대",
+   "name": "산들산들 유기농 순면 생리대",
+   "type": "product",
+   "categories": [
+    {
+     "key": "products-beauty-feminine",
+     "name_ko": "생리대 및 여성용품",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "85a4da7e-4ee4-4d97-a005-b63dcd007eb0",
+   "slug": "산들애",
+   "name": "산들애",
+   "type": "seasoning product",
+   "categories": [
+    {
+     "key": "products-food-condiments",
+     "name_ko": "소스 및 조미료",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0769,
+    "trials_4w": 26,
+    "mentions_4w": 2,
+    "questions": 1
+   }
+  },
+  {
+   "id": "6b858c93-49ef-446a-8e50-80b7556aec26",
+   "slug": "산들유치원",
+   "name": "산들유치원",
+   "type": "kindergarten",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0909,
+    "trials_4w": 11,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "a400cbf2-ad8e-4d18-946a-015558cae77b",
+   "slug": "산들해",
+   "name": "산들해",
+   "type": "restaurant",
+   "categories": [
+    {
+     "key": "places-dining",
+     "name_ko": "식당",
+     "level": 2
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "ae44446a-3530-43e1-a867-9133367af5ff",
+   "slug": "산들로",
+   "name": "산들로",
+   "type": "brand",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "d170bfd5-0fc1-4915-b4c0-7c47d9071cba",
+   "slug": "산들바람김치",
+   "name": "산들바람김치",
+   "type": "kimchi brand",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "faaee3b2-796a-4e62-a467-89d22b0c6d5e",
+   "slug": "산들해-송파점",
+   "name": "산들해 송파점",
+   "type": "restaurant",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "24507a74-c1b2-465f-a37e-4dd42dd8b45e",
+   "slug": "남양주-산들소리수목원",
+   "name": "남양주 산들소리수목원",
+   "type": "arboretum",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "c9329123-a21f-4a7e-90c8-a5f1e1c7cfa5",
+   "slug": "sandro-women-s-fashion-brand",
+   "name": "Sandro",
+   "type": "clothing brand",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "c181c4f2-f04a-4082-b01d-e8dd4daee0e3",
+   "slug": "centr-2",
+   "name": "Centr",
+   "type": "application",
+   "categories": [
+    {
+     "key": "software-health-fitness",
+     "name_ko": "피트니스 및 운동 앱",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 52,
+    "mentions_4w": 2,
+    "questions": 2
+   }
+  },
+  {
+   "id": "1792d4b6-05aa-4f22-b38d-e9d0bb1312cb",
+   "slug": "산토리",
+   "name": "산토리",
+   "type": "distillery",
+   "categories": [
+    {
+     "key": "products-food",
+     "name_ko": "식품 및 음료",
+     "level": 2
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0769,
+    "trials_4w": 78,
+    "mentions_4w": 6,
+    "questions": 3
+   }
+  },
+  {
+   "id": "40e84df1-f6db-432e-b824-7ab9a46a10b6",
+   "slug": "싸인딜",
+   "name": "싸인딜",
+   "type": "electronic contract service",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "c216fbcd-6d63-4ce8-9f7e-646c0323a8a2",
+   "slug": "sentry-2",
+   "name": "Sentry",
+   "type": "error monitoring tool",
+   "categories": [
+    {
+     "key": "software-development",
+     "name_ko": "개발 및 기술",
+     "level": 2
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.1308,
+    "trials_4w": 107,
+    "mentions_4w": 14,
+    "questions": 5
+   }
+  },
+  {
+   "id": "0013065d-1ab9-49ff-8c4f-71addade6605",
+   "slug": "센트로-로펌",
+   "name": "센트로 (로펌)",
+   "type": "law_firm",
+   "categories": [
+    {
+     "key": "services-legal-realestate",
+     "name_ko": "부동산 및 임대차 분쟁",
+     "level": 3
+    }
+   ],
+   "score_summary": {
+    "inclusion_rate_4w": 0.0385,
+    "trials_4w": 26,
+    "mentions_4w": 1,
+    "questions": 1
+   }
+  },
+  {
+   "id": "70bd6ec9-fc90-47a7-bd35-598b19979d08",
+   "slug": "centra",
+   "name": "Centra",
+   "type": "ecommerce platform",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "417c3d68-c35a-43c0-a57a-ca936388af32",
+   "slug": "센트로",
+   "name": "센트로",
+   "type": "product line",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  },
+  {
+   "id": "70776670-0d93-4065-876f-6147a4114179",
+   "slug": "사운드로우",
+   "name": "사운드로우",
+   "type": "ai music generator",
+   "categories": [],
+   "score_summary": {
+    "inclusion_rate_4w": null,
+    "trials_4w": 0,
+    "mentions_4w": 0,
+    "questions": 0
+   }
+  }
+ ]
+}

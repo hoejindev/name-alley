@@ -22,5 +22,6 @@ API 키는 `.env.example`을 `.env.local`로 복사해 넣습니다. 키는 서�
 ```bash
 npm run build
 npm run typecheck
+npm test
 npm run check:keys -- --built
 ```
