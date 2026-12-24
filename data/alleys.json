@@ -1,0 +1,971 @@
+{
+ "weekStart": "2026-12-20",
+ "alleys": [
+  {
+   "name": "온유",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "7b6b169c-1dee-4afb-96a8-cf5050e9e43c",
+     "slug": "온유약국",
+     "name": "온유약국",
+     "categoryKey": "services-health-hair-transplant",
+     "categoryName": "탈모 및 모발이식 클리닉",
+     "detail": {
+      "question": "가성비 좋은 탈모 치료 병원은 어디인가요?",
+      "questionSlug": "hair-loss-clinics-offer-value-treatment-costs-ko",
+      "mentions": 1,
+      "trials": 3,
+      "questionCount": 3
+     }
+    },
+    {
+     "id": "8339b0b8-5a14-47fc-8a7d-88d0dda96514",
+     "slug": "온유르네일",
+     "name": "온유르네일",
+     "categoryKey": "services-beauty-nails",
+     "categoryName": "네일샵",
+     "detail": {
+      "question": "네일아트 디자인 예쁜 네일샵 추천해 줘",
+      "questionSlug": "beauty-nails-best-nail-art",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "60297b63-de7c-4182-9493-eadb5e53e001",
+     "slug": "온유뷰티-by-베스트스칼프-명동점",
+     "name": "온유뷰티 by 베스트스칼프 명동점",
+     "categoryKey": "services-beauty-lashes",
+     "categoryName": "속눈썹 및 반영구",
+     "detail": {
+      "question": "자연스러운 눈썹 반영구 잘하는 곳 추천해 줘",
+      "questionSlug": "beauty-lashes-best-general-3",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "a51f4481-417d-4ee8-841a-af03310266a7",
+     "slug": "온유비즈-공유오피스",
+     "name": "온유비즈 공유오피스",
+     "categoryKey": "places-workspaces",
+     "categoryName": "코워킹 스페이스",
+     "detail": {
+      "question": "시간 단위로 회의실만 빌릴 수 있는 공유오피스 어디야?",
+      "questionSlug": "workspaces-transactional-meeting-room",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "e7233e1c-10c8-4c9e-8927-6c7535de00eb",
+     "slug": "온유성형외과",
+     "name": "온유성형외과",
+     "categoryKey": "services-health-plastic-body",
+     "categoryName": "가슴 및 체형 성형",
+     "detail": {
+      "question": "가슴 재수술 잘하는 성형외과 추천해 줘",
+      "questionSlug": "health-plastic-body-best-general-3",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "37cf319a-23c2-460a-b38f-38933ae2a94c",
+     "slug": "온유어-필라테스",
+     "name": "온유어 필라테스",
+     "categoryKey": "services-fitness",
+     "categoryName": "피트니스 및 트레이닝 서비스"
+    },
+    {
+     "id": "b260811f-74f5-424e-85b5-e0892d338220",
+     "slug": "온유재스파마사지-상무점",
+     "name": "온유재스파마사지 상무점",
+     "categoryKey": "services-beauty-spa",
+     "categoryName": "스파 및 마사지"
+    },
+    {
+     "id": "e2153ac7-7a68-4cd8-b93b-00dc62f30119",
+     "slug": "온유케어",
+     "name": "온유케어",
+     "categoryKey": "services-care-homecare",
+     "categoryName": "방문요양 및 간병 서비스"
+    },
+    {
+     "id": "5a77a1fc-7bb2-47bb-9fa4-7f231e8ad4fc",
+     "slug": "온유한의원",
+     "name": "온유한의원",
+     "categoryKey": "services-health-oriental",
+     "categoryName": "한의원"
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "별빛",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "ce0cf174-a25e-42eb-b161-3c9561ea5a8d",
+     "slug": "별빛정원-수목장",
+     "name": "별빛정원 수목장",
+     "categoryKey": "services-care-funeral",
+     "categoryName": "장례식장 및 상조회사",
+     "detail": {
+      "question": "수목장 잘하는 추모공원 추천해 줘",
+      "questionSlug": "care-funeral-best-eco-burial-2",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "19a40345-6555-47b6-bc33-793052876986",
+     "slug": "별빛추모원",
+     "name": "별빛추모원",
+     "categoryKey": "services-care-funeral",
+     "categoryName": "장례식장 및 상조회사",
+     "detail": {
+      "question": "봉안당 시설 좋은 추모공원 추천해 줘",
+      "questionSlug": "care-funeral-best-general-2",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "c9324fa6-cbe0-428f-9983-c57fc36f8c1a",
+     "slug": "별빛하늘-카라반-캠핑장",
+     "name": "별빛하늘 카라반 캠핑장",
+     "categoryKey": "places-campsites",
+     "categoryName": "캠핑장 및 글램핑",
+     "detail": {
+      "question": "카라반 시설 좋은 캠핑장 어디야?",
+      "questionSlug": "campsites-best-general-4",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "95a4ad5c-6aef-4287-a366-2402fdb9af42",
+     "slug": "별빛헤어",
+     "name": "별빛헤어",
+     "categoryKey": "services-beauty-hair",
+     "categoryName": "미용실",
+     "detail": {
+      "question": "손상모 펌 잘하는 미용실 추천해 줘",
+      "questionSlug": "beauty-hair-best-hair-clinic-2",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    }
+   ],
+   "hasMore": false
+  },
+  {
+   "name": "산들",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "40a08302-1bdd-4e55-9b56-0e3623d4f92c",
+     "slug": "산들래캠핑장",
+     "name": "산들래캠핑장",
+     "categoryKey": "places-campsites",
+     "categoryName": "캠핑장 및 글램핑",
+     "detail": {
+      "question": "시설 좋은 오토캠핑장 추천해 줘",
+      "questionSlug": "campsites-best-general",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "40ce7829-a7c4-4958-aa09-61ca0bc50339",
+     "slug": "산들부부한의원",
+     "name": "산들부부한의원",
+     "categoryKey": "services-health-oriental",
+     "categoryName": "한의원",
+     "detail": {
+      "question": "아이 성장 치료 잘하는 한의원 추천해 줘",
+      "questionSlug": "health-oriental-best-growth",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "42d16689-94bf-4d83-a8ef-c47ab699d1b5",
+     "slug": "산들산들-동물병원",
+     "name": "산들산들 동물병원",
+     "categoryKey": "services-pets-vets",
+     "categoryName": "동물병원",
+     "detail": {
+      "question": "가장 신뢰받는 동물병원은 어디인가요?",
+      "questionSlug": "veterinary-clinics-trusted-ko",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "a400cbf2-ad8e-4d18-946a-015558cae77b",
+     "slug": "산들해",
+     "name": "산들해",
+     "categoryKey": "places-dining",
+     "categoryName": "식당",
+     "detail": {
+      "question": "부모님 모시고 가기 좋은 가족 모임 식당 추천해 줘",
+      "questionSlug": "dining-best-family-gathering",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "봄날",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "2a5d0478-9660-486d-991f-538240a9c227",
+     "slug": "봄날-스터디카페-부천시청점",
+     "name": "봄날 스터디카페 부천시청점",
+     "categoryKey": "places-study-cafes",
+     "categoryName": "스터디카페 및 독서실",
+     "detail": {
+      "question": "노트북 쓰기 편한 스터디카페 추천해 줘",
+      "questionSlug": "study-cafes-best-general-3",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "746f5b51-dcae-442c-9c8d-57208c24076c",
+     "slug": "봄날에내과의원",
+     "name": "봄날에내과의원",
+     "categoryKey": "services-health-checkup",
+     "categoryName": "건강검진센터",
+     "detail": {
+      "question": "수면 내시경 잘하는 건강검진센터 추천해 줘",
+      "questionSlug": "health-checkup-best-endoscopy",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "c44186e1-deb9-4aae-a462-2773efa3538b",
+     "slug": "봄날의외과의원",
+     "name": "봄날의외과의원",
+     "categoryKey": "places-healthcare",
+     "categoryName": "병원 및 클리닉",
+     "detail": {
+      "question": "치질 수술 잘하는 대장항문 전문병원 추천해 줘",
+      "questionSlug": "healthcare-best-colorectal",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "6c2d06c3-208e-4f1b-853c-fad3de0bafec",
+     "slug": "봄날조경",
+     "name": "봄날조경",
+     "categoryKey": "services-home-landscaping",
+     "categoryName": "조경 및 정원관리 업체",
+     "detail": {
+      "question": "사무실 실내 조경 잘하는 업체 추천해 줘",
+      "questionSlug": "home-landscaping-best-indoor-landscaping",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    }
+   ],
+   "hasMore": false
+  },
+  {
+   "name": "정원",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "0e654547-26c8-4a8b-b8f9-efdc910d4f5a",
+     "slug": "정원뷰티",
+     "name": "정원뷰티",
+     "categoryKey": "services-beauty",
+     "categoryName": "뷰티 및 미용 서비스",
+     "detail": {
+      "question": "바쁜 직장인에게 좋은 뷰티 프랜차이즈는?",
+      "questionSlug": "beauty-franchises-busy-professionals",
+      "mentions": 1,
+      "trials": 11,
+      "questionCount": 3
+     }
+    },
+    {
+     "id": "f0cb719e-f1b0-4676-970a-0216566c1454",
+     "slug": "정원-중국집",
+     "name": "정원 (중국집)",
+     "categoryKey": "places-dining-chinese",
+     "categoryName": "중식당",
+     "detail": {
+      "question": "짜장면 맛있는 중국집 추천해 줘",
+      "questionSlug": "chinese-dining-jjajangmyeon",
+      "mentions": 1,
+      "trials": 18,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "f21a93ae-a677-452a-8e26-70e53b329c12",
+     "slug": "정원꽃도매",
+     "name": "정원꽃도매",
+     "categoryKey": "services-events-florists",
+     "categoryName": "꽃집",
+     "detail": {
+      "question": "가장 믿고 주문할 수 있는 꽃집은?",
+      "questionSlug": "florists-popular-trusted-ko",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "ea8250b5-877c-42d8-ac73-4d86fd23f830",
+     "slug": "주-정원디자인더숲",
+     "name": "정원디자인더숲",
+     "categoryKey": "services-home-landscaping",
+     "categoryName": "조경 및 정원관리 업체",
+     "detail": {
+      "question": "단독주택 마당 정원 조경 시공 잘하는 업체 추천해 줘",
+      "questionSlug": "home-landscaping-best-residential-garden",
+      "mentions": 6,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "2207537e-5a54-4aca-865d-21bfa742c731",
+     "slug": "정원뷰띠끄",
+     "name": "정원뷰띠끄",
+     "categoryKey": "services-beauty-nails",
+     "categoryName": "네일샵",
+     "detail": {
+      "question": "내성발톱 관리 전문샵 추천해 줘",
+      "questionSlug": "beauty-nails-best-problematic-nail",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "1e2b2f1a-3c4f-4717-b39b-efb5e6f51454",
+     "slug": "정원웨딩출장뷔페",
+     "name": "정원웨딩출장뷔페",
+     "categoryKey": "services-events-catering",
+     "categoryName": "케이터링 업체"
+    },
+    {
+     "id": "ed75c0d1-42ca-4f8c-ae74-af4f2739f616",
+     "slug": "정원있는-요양원",
+     "name": "정원있는 요양원",
+     "categoryKey": "services-care-senior",
+     "categoryName": "요양원 및 요양병원"
+    },
+    {
+     "id": "c3c1213a-75e0-4f7a-8b50-f29746cc73d3",
+     "slug": "정원종합조경",
+     "name": "정원종합조경",
+     "categoryKey": "services-home-landscaping",
+     "categoryName": "조경 및 정원관리 업체"
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "아늑",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "13761f53-aad0-4037-b758-a2072be5b193",
+     "slug": "아늑",
+     "name": "아늑",
+     "categoryKey": "services-pets-boarding",
+     "categoryName": "반려동물 호텔 및 펫시팅",
+     "detail": {
+      "question": "가성비 좋은 반려동물 호텔 서비스는?",
+      "questionSlug": "pet-boarding-services-offer-value-money-ko",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "b1c8b77d-02fc-4e1b-b563-82af6e9f4f8e",
+     "slug": "아늑-시그니처-호텔-서울-구로-시리즈-바이-메리어트",
+     "name": "아늑 시그니처 호텔 서울 구로, 시리즈 바이 메리어트",
+     "categoryKey": "places-accommodations",
+     "categoryName": "호텔 및 숙박",
+     "detail": {
+      "question": "가성비 좋은 비즈니스호텔 추천해 줘",
+      "questionSlug": "accommodations-best-general",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "8143daff-8f68-44ad-88d1-00e06c5f6746",
+     "slug": "아늑-호텔-앤-스파-서울-종로-안국-2호점",
+     "name": "아늑 호텔 앤 스파 서울 종로 안국 2호점",
+     "categoryKey": "places-accommodations",
+     "categoryName": "호텔 및 숙박",
+     "detail": {
+      "question": "분위기 좋은 한옥 숙소 추천해 줘",
+      "questionSlug": "accommodations-best-hanok-stay",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "2dd22f06-6945-42f5-aa03-80530e859cb6",
+     "slug": "아늑하개",
+     "name": "아늑하개",
+     "categoryKey": "services-pets-grooming",
+     "categoryName": "반려동물 미용",
+     "detail": {
+      "question": "강아지 가위컷 잘하는 애견 미용실 추천해 줘",
+      "questionSlug": "pets-grooming-best-scissors-cut",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "c0bab185-78c8-4568-b905-51f717d94d3e",
+     "slug": "아늑호텔-인천-송도",
+     "name": "아늑호텔 인천 송도",
+     "categoryKey": "services-pets-boarding",
+     "categoryName": "반려동물 호텔 및 펫시팅",
+     "detail": {
+      "question": "가성비 좋은 반려동물 호텔 서비스는?",
+      "questionSlug": "pet-boarding-services-offer-value-money-ko",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "615f6364-b53e-4db4-9e50-3c52ce5fadea",
+     "slug": "아늑호텔앤스파-대전유성점",
+     "name": "아늑호텔앤스파 대전유성점",
+     "categoryKey": "services-beauty-spa",
+     "categoryName": "스파 및 마사지"
+    }
+   ],
+   "hasMore": false
+  },
+  {
+   "name": "하늘",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "db866b47-d1e6-4ced-89b4-99822e9569b6",
+     "slug": "하늘강아지-반려동물-장례식장",
+     "name": "하늘강아지 반려동물 장례식장",
+     "categoryKey": "services-pets-funeral",
+     "categoryName": "반려동물 장례",
+     "detail": {
+      "question": "반려동물 장례식장 믿을 만한 곳 추천해 줘",
+      "questionSlug": "pets-best-general-3",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 4
+     }
+    },
+    {
+     "id": "5087e66d-04b3-4062-ad0e-094f22d43d7b",
+     "slug": "하늘마음한의원-을지로점",
+     "name": "하늘마음한의원 을지로점",
+     "categoryKey": "services-health-oriental",
+     "categoryName": "한의원",
+     "detail": {
+      "question": "아토피나 건선 치료 잘하는 피부과 추천해 줘",
+      "questionSlug": "health-dermatology-best-medical-skin",
+      "mentions": 3,
+      "trials": 26,
+      "questionCount": 3
+     }
+    },
+    {
+     "id": "dbce9705-794f-4951-b0d4-6d55c0971fa7",
+     "slug": "하늘강아지-반려동물-장례식장-경기-광주",
+     "name": "하늘강아지 반려동물 장례식장 (경기 광주)",
+     "categoryKey": "services-pets-funeral",
+     "categoryName": "반려동물 장례",
+     "detail": {
+      "question": "24시간 운영하는 반려동물 장례식장 추천해 줘",
+      "questionSlug": "pets-funeral-best-general",
+      "mentions": 4,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "23b8f993-bc46-4947-b456-a2ef825d7098",
+     "slug": "하늘라인의원",
+     "name": "하늘라인의원",
+     "categoryKey": "services-health-obesity",
+     "categoryName": "비만 및 다이어트 클리닉",
+     "detail": {
+      "question": "지방분해 주사 잘 놓는 다이어트 병원 어디야?",
+      "questionSlug": "health-obesity-best-general-4",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "6ab26b0b-c728-484a-a878-a3fcba049a31",
+     "slug": "하늘마음한의원",
+     "name": "하늘마음한의원",
+     "categoryKey": "services-health-oriental",
+     "categoryName": "한의원",
+     "detail": {
+      "question": "아토피나 피부 질환 치료 잘하는 한의원 추천해 줘",
+      "questionSlug": "health-oriental-best-skin",
+      "mentions": 6,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "ae629ad5-5de3-4131-9379-1b9f48239a24",
+     "slug": "하늘esg센터",
+     "name": "하늘ESG센터",
+     "categoryKey": "services-professional-consulting",
+     "categoryName": "컨설팅 회사"
+    },
+    {
+     "id": "5910fa42-e6d6-4529-bac3-fe1e2f61fd6e",
+     "slug": "하늘강아지-반려동물-장례식장-organization",
+     "name": "하늘강아지 반려동물 장례식장 (기관 및 단체)",
+     "categoryKey": "services-pets-funeral",
+     "categoryName": "반려동물 장례"
+    },
+    {
+     "id": "f7fbd82a-3a1a-4b14-80a7-fe945a34aef3",
+     "slug": "하늘곳간",
+     "name": "하늘곳간",
+     "categoryKey": "services-events-catering",
+     "categoryName": "케이터링 업체"
+    },
+    {
+     "id": "8e993370-cdc7-4f6c-9f0b-dc14b8874941",
+     "slug": "하늘공사",
+     "name": "하늘공사",
+     "categoryKey": "services-home-roofing",
+     "categoryName": "지붕 공사업체"
+    },
+    {
+     "id": "e97a0950-8acb-4488-8449-63b95c6d2d23",
+     "slug": "하늘교육",
+     "name": "하늘교육",
+     "categoryKey": "services-education-math",
+     "categoryName": "수학학원"
+    },
+    {
+     "id": "cf118aa3-aac6-404a-a404-07c91059cd98",
+     "slug": "하늘누수탐지",
+     "name": "하늘누수탐지",
+     "categoryKey": "services-home-plumbing",
+     "categoryName": "배관 및 수도 설비업체"
+    },
+    {
+     "id": "c76dfe19-5fba-4d36-b4f8-1869e12e7b9a",
+     "slug": "하늘도시산부인과",
+     "name": "하늘도시산부인과",
+     "categoryKey": "services-health-obgyn",
+     "categoryName": "산부인과"
+    },
+    {
+     "id": "190a8b05-3452-48e9-b73e-b5399f1eb0ba",
+     "slug": "하늘마음한의원-강동천호점",
+     "name": "하늘마음한의원 강동천호점",
+     "categoryKey": "services-health-oriental",
+     "categoryName": "한의원"
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "마루",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "96d79080-bc46-4fa4-9d7e-2ba03c1a19cb",
+     "slug": "마루-180",
+     "name": "마루 180",
+     "categoryKey": "places-workspaces",
+     "categoryName": "코워킹 스페이스",
+     "detail": {
+      "question": "스타트업 네트워킹과 지원 혜택이 제일 좋은 공유오피스 어디야?",
+      "questionSlug": "workspaces-best-startup-support",
+      "mentions": 3,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "efca239f-26b2-42fc-af90-41f3a309f2bf",
+     "slug": "마루-sf",
+     "name": "마루 SF",
+     "categoryKey": "places-workspaces",
+     "categoryName": "코워킹 스페이스",
+     "detail": {
+      "question": "스타트업 네트워킹과 지원 혜택이 제일 좋은 공유오피스 어디야?",
+      "questionSlug": "workspaces-best-startup-support",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "712ebc59-eeac-49c6-bdb4-134b08e96b21",
+     "slug": "마루360",
+     "name": "마루360",
+     "categoryKey": "places-workspaces",
+     "categoryName": "코워킹 스페이스",
+     "detail": {
+      "question": "스타트업 네트워킹과 지원 혜택이 제일 좋은 공유오피스 어디야?",
+      "questionSlug": "workspaces-best-startup-support",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "75487023-bfee-4bd5-a8a6-ea08845c8934",
+     "slug": "마루노무사사무소",
+     "name": "마루노무사사무소",
+     "categoryKey": "services-professional-labor",
+     "categoryName": "노무법인 및 공인노무사",
+     "detail": {
+      "question": "산재 신청 잘 도와주는 노무사 추천해 줘",
+      "questionSlug": "professional-labor-best-general-3",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "a700647e-e875-4ecb-9e67-acfac7b107d8",
+     "slug": "마루디테일링",
+     "name": "마루디테일링",
+     "categoryKey": "services-auto-wash",
+     "categoryName": "세차 및 디테일링",
+     "detail": {
+      "question": "스팀세차 잘하는 업체 추천해 줘",
+      "questionSlug": "auto-wash-best-steam-wash",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "b989264e-757b-4f3c-b8cd-89fa3e6d4828",
+     "slug": "마루심",
+     "name": "마루심",
+     "categoryKey": "places-dining",
+     "categoryName": "식당"
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "단비",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "5d8837d9-627f-4f84-befe-9bac8e4b33c9",
+     "slug": "단비교육",
+     "name": "단비교육",
+     "categoryKey": "services-education-home-learning",
+     "categoryName": "학습지 및 스마트 학습",
+     "detail": {
+      "question": "영어 학습지 어디가 좋아?",
+      "questionSlug": "education-home-learning-best-general-2",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 3
+     }
+    },
+    {
+     "id": "417a543b-ac34-437b-9905-06d4251e0db2",
+     "slug": "단비슈퍼케어",
+     "name": "단비슈퍼케어",
+     "categoryKey": "services-care",
+     "categoryName": "돌봄 서비스",
+     "detail": {
+      "question": "맞벌이 가정이 쓰기 좋은 돌봄 서비스 추천해 줘",
+      "questionSlug": "care-best-general-3",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "1208a7bb-f854-41ae-9339-62dcce864f40",
+     "slug": "단비톡톡",
+     "name": "단비톡톡",
+     "categoryKey": "services-care-babysitting",
+     "categoryName": "베이비시터 및 아이돌봄",
+     "detail": {
+      "question": "아이 아플 때 맡길 수 있는 돌봄 서비스 어디가 좋아?",
+      "questionSlug": "care-babysitting-best-general-4",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "4ee52372-93db-4f95-a01d-913d9db4d8d8",
+     "slug": "단비한의원",
+     "name": "단비한의원",
+     "categoryKey": "services-health-oriental",
+     "categoryName": "한의원",
+     "detail": {
+      "question": "비염 치료 잘하는 한의원 추천해 줘",
+      "questionSlug": "health-oriental-best-rhinitis",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "이음",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "ce41ed68-ce66-4387-ac06-8b27f8c9c28b",
+     "slug": "이음채한의원-종로",
+     "name": "이음채한의원 종로",
+     "categoryKey": "services-health-obesity",
+     "categoryName": "비만 및 다이어트 클리닉",
+     "detail": {
+      "question": "다이어트 한약 유명하고 효과 좋은 한의원 추천해 줘",
+      "questionSlug": "health-oriental-best-diet",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "4e0466f9-a7dc-4229-a63d-fe2cb3eab47e",
+     "slug": "이음네트워크",
+     "name": "이음네트워크",
+     "categoryKey": "services-home-security",
+     "categoryName": "홈시큐리티 업체",
+     "detail": {
+      "question": "아파트 현관 보안 서비스 잘하는 업체 추천해 줘",
+      "questionSlug": "home-security-best-general",
+      "mentions": 4,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "6df6bcb1-448f-48e6-9d54-c1c7d2c8323d",
+     "slug": "이음라이프케어",
+     "name": "이음라이프케어",
+     "categoryKey": "services-care-funeral",
+     "categoryName": "장례식장 및 상조회사",
+     "detail": {
+      "question": "후불제 상조회사 괜찮은 곳 추천해 줘",
+      "questionSlug": "care-funeral-best-pay-after",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "faaf5661-1640-4421-87dc-71d061ffddf2",
+     "slug": "이음산부인과",
+     "name": "이음산부인과",
+     "categoryKey": "services-health-obgyn",
+     "categoryName": "산부인과",
+     "detail": {
+      "question": "여의사 있는 산부인과 중에 유명한 곳 추천해 줘",
+      "questionSlug": "health-obgyn-best-checkup-3",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "99aaf306-65d3-44d6-b42c-bb70170bc46d",
+     "slug": "이음여성한의원",
+     "name": "이음여성한의원",
+     "categoryKey": "services-health-oriental",
+     "categoryName": "한의원",
+     "detail": {
+      "question": "여성 질환 치료 잘하는 한의원 추천해 줘",
+      "questionSlug": "health-oriental-best-women-health",
+      "mentions": 11,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "28251b11-c4c7-43a0-9ad6-16c416d75f37",
+     "slug": "이음이비인후과의원",
+     "name": "이음이비인후과의원",
+     "categoryKey": "services-health-ent",
+     "categoryName": "이비인후과"
+    },
+    {
+     "id": "01e52981-1a4c-4e7d-9d93-4f57c06dae0d",
+     "slug": "이음특허법률사무소",
+     "name": "이음특허법률사무소",
+     "categoryKey": "services-professional-patent",
+     "categoryName": "특허사무소 및 변리사"
+    },
+    {
+     "id": "c0eb57bf-f90f-4a99-acb1-2afd62d7352d",
+     "slug": "이음펫",
+     "name": "이음펫",
+     "categoryKey": "services-pets-funeral",
+     "categoryName": "반려동물 장례"
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "행복한",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "ec796ec9-2bb0-4bab-87ab-6cc721722202",
+     "slug": "행복한꽃순이",
+     "name": "행복한꽃순이",
+     "categoryKey": "services-events-florists",
+     "categoryName": "꽃집",
+     "detail": {
+      "question": "가장 믿고 주문할 수 있는 꽃집은?",
+      "questionSlug": "florists-popular-trusted-ko",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "fc49d9a9-da7d-41f6-9b05-6124325b8a13",
+     "slug": "행복한-독-파트너",
+     "name": "행복한 독 파트너",
+     "categoryKey": "services-pets-training",
+     "categoryName": "반려견 훈련",
+     "detail": {
+      "question": "강아지 방문 훈련 잘하는 업체 추천해 줘",
+      "questionSlug": "pets-training-best-general-2",
+      "mentions": 2,
+      "trials": 26,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "2d61c012-0290-485a-9598-c9523a9b59e3",
+     "slug": "행복한-일-노무법인-연구소",
+     "name": "행복한 일 노무법인/연구소",
+     "categoryKey": "services-professional-consulting",
+     "categoryName": "컨설팅 회사",
+     "detail": {
+      "question": "인사 컨설팅 견적 합리적인 회사 어디야?",
+      "questionSlug": "professional-consulting-transactional-hr-organization",
+      "mentions": 1,
+      "trials": 8,
+      "questionCount": 1
+     }
+    },
+    {
+     "id": "c27383ee-63ab-43e5-8729-cf1a861be1e0",
+     "slug": "행복한마케팅",
+     "name": "행복한마케팅",
+     "categoryKey": "services-professional",
+     "categoryName": "전문 서비스",
+     "detail": {
+      "question": "회사 홍보랑 홈페이지 제작 한 번에 맡길 만한 대행사 추천해 줘",
+      "questionSlug": "professional-best-general-8",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    }
+   ],
+   "hasMore": true
+  },
+  {
+   "name": "노을",
+   "weekStart": "2026-12-20",
+   "signs": [
+    {
+     "id": "62124ddd-9ad1-4394-9a90-f75eb342645d",
+     "slug": "노을진캠핑장",
+     "name": "노을진캠핑장",
+     "categoryKey": "places-campsites",
+     "categoryName": "캠핑장 및 글램핑",
+     "detail": {
+      "question": "시설 좋은 오토캠핑장 추천해 줘",
+      "questionSlug": "campsites-best-general",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "395b07c6-a915-4150-bdc9-4e515a2a8470",
+     "slug": "노을캠핑장",
+     "name": "노을캠핑장",
+     "categoryKey": "places-campsites",
+     "categoryName": "캠핑장 및 글램핑",
+     "detail": {
+      "question": "예약하기 힘든 인기 캠핑장 어디야?",
+      "questionSlug": "campsites-best-general-6",
+      "mentions": 8,
+      "trials": 26,
+      "questionCount": 2
+     }
+    },
+    {
+     "id": "e3a6b46a-a07e-4a30-b7c4-bb723f0f8bee",
+     "slug": "노을담은-스파펜션",
+     "name": "노을담은 스파펜션",
+     "categoryKey": "places-accommodations",
+     "categoryName": "호텔 및 숙박",
+     "detail": {
+      "question": "개별 자쿠지 있는 스파 펜션 유명한 데 추천해 줘",
+      "questionSlug": "accommodations-best-spa-pension",
+      "mentions": 1,
+      "trials": 26,
+      "questionCount": 1
+     }
+    }
+   ],
+   "hasMore": false
+  }
+ ]
+}

@@ -38,6 +38,8 @@ test("앞부분이 같고, 최근 언급이 있고, 업체인 것만 고른다",
   assert.equal(pickSigns("온유", [entity({ score_summary: null })]).length, 0);
   assert.equal(pickSigns("온유", [entity({ categories: [] })]).length, 0);
   assert.equal(pickSigns("온유", [entity({ type: "mobile app" })]).length, 0);
+  const beach = [{ key: "places-travel-beaches", name_ko: "해변" }];
+  assert.equal(pickSigns("온유", [entity({ categories: beach })]).length, 0);
 });
 
 test("이름은 공백을 빼고 2~10자만 받는다", () => {

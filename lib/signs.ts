@@ -15,12 +15,33 @@ export type Sign = {
   name: string;
   categoryKey: string;
   categoryName: string;
+  detail?: SignDetail;
+};
+
+/** 간판을 눌렀을 때 보여 주는, 그 이름이 나온 질문 하나 */
+export type SignDetail = {
+  question: string;
+  questionSlug: string;
+  mentions: number;
+  trials: number;
+  questionCount: number;
+};
+
+export type Alley = {
+  name: string;
+  weekStart: string;
+  signs: Sign[];
+  /** 검색 결과가 꽉 차서 간판이 더 있을 수 있음 */
+  hasMore: boolean;
 };
 
 export const SEARCH_LIMIT = 20;
 
 /** 업체가 들어 있는 분류. 제품, 앱, 작품, 인물 분류는 빠진다. */
 const SHOP_CATEGORIES = ["services-", "places-"];
+
+/** places- 안에서도 가게가 아니라 장소나 지역인 분류 */
+const LANDMARK_CATEGORIES = ["places-travel", "places-cities", "places-cultural", "places-shopping", "places-realestate"];
 
 /** 업체 분류에 섞여 들어올 수 있는, 업체가 아닌 종류 */
 const NOT_A_SHOP = /\b(app|software|person|product|book|film|movie|song|game|character)\b/i;
@@ -42,6 +63,7 @@ export function pickSigns(name: string, entities: SearchEntity[]): Sign[] {
       compact(entity.name).startsWith(prefix) &&
       (entity.score_summary?.mentions_4w ?? 0) > 0 &&
       SHOP_CATEGORIES.some((key) => category.key.startsWith(key)) &&
+      !LANDMARK_CATEGORIES.some((key) => category.key.startsWith(key)) &&
       !NOT_A_SHOP.test(entity.type ?? "");
     if (!isSign) return [];
     return [
