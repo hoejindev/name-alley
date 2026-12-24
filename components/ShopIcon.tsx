@@ -23,9 +23,9 @@ const ICONS: [RegExp, ReactNode][] = [
 ];
 const DEFAULT = <path d="M6 10h40l3 12H3zM8 25h36v20H8z" />;
 
-export function ShopIcon({ category }: { category: string }) {
+export function ShopIcon({ category, size }: { category: string; size?: number }) {
   return (
-    <svg viewBox="0 0 52 52" fill="#2a2a24" aria-hidden="true">
+    <svg viewBox="0 0 52 52" width={size} height={size} fill="#2a2a24" aria-hidden="true">
       {ICONS.find(([words]) => words.test(category))?.[1] ?? DEFAULT}
     </svg>
   );

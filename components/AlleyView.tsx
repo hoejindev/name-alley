@@ -129,7 +129,7 @@ export function AlleyView({ name, alley, examples }: { name: string; alley: Alle
         onAdd={(added) => changeCandidates(addCandidate(shownNames(name, candidates), added))}
         onRemove={(removed) => changeCandidates(candidates.filter((item) => item !== removed))}
       />
-      {loaded.state === "ready" && <Pick name={name} />}
+      {loaded.state === "ready" && <Pick key={trade} name={name} trade={trade} />}
 
       <nav className="others" aria-label="다른 이름 골목">
         <h2>다른 이름 골목</h2>

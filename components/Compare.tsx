@@ -3,9 +3,9 @@
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { MAX_CANDIDATES } from "@/lib/candidates.ts";
+import { boardOf } from "@/lib/look.ts";
 import { countTrades, normalizeName, type Alley } from "@/lib/signs.ts";
 import { isSameTrade, type TradeLabel } from "@/lib/trades.ts";
-import { boardOf } from "./Street";
 import { failureText, useLoaded } from "./useLoaded";
 
 type Props = {

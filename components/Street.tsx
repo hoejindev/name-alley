@@ -2,24 +2,9 @@
 
 import { useEffect, useRef } from "react";
 import { signText } from "@/lib/text.ts";
+import { boardOf, HEIGHTS, shopSize, wallOf } from "@/lib/look.ts";
 import type { Sign } from "@/lib/signs.ts";
 import { ShopIcon } from "./ShopIcon";
-
-const WALLS = ["#d9c9a3", "#a9bfae", "#d98f6c", "#c7b7b0", "#8fae9f", "#e0b04f", "#b9a58a", "#cfd3bd", "#c97b63"];
-const HEIGHTS = [318, 272, 352, 296, 336, 262];
-const BOARDS = [
-  { background: "#c8402b", color: "#fff6df", font: "Black Han Sans" },
-  { background: "#f4ecd6", color: "#1f4a3c", font: "Song Myung" },
-  { background: "#1f4a3c", color: "#f6dc8c", font: "Do Hyeon" },
-  { background: "#efb832", color: "#2a2117", font: "Jua" },
-  { background: "#fffaf0", color: "#b0342a", font: "Song Myung" },
-  { background: "#28506b", color: "#fff6df", font: "Do Hyeon" },
-  { background: "#6b3427", color: "#f5dfb8", font: "Song Myung" },
-];
-
-export function boardOf(sign: Sign, index: number) {
-  return BOARDS[(index * 3 + sign.name.length) % BOARDS.length];
-}
 
 type Props = {
   name: string;
@@ -83,17 +68,14 @@ function Shop({ sign, index, selected, onSelect }: { sign: Sign; index: number; 
   const text = signText(sign.name);
   const board = boardOf(sign, index);
   const vertical = text.length <= 5 && index % 3 === 2;
-  const fontSize = text.length > 14 ? 18 : text.length > 8 ? 22 : 25;
-  // 띄어쓰기 없는 가장 긴 말이 한 줄에 들어가는 너비
-  const longest = Math.max(...text.split(" ").map((word) => word.length));
-  const width = vertical ? 148 : Math.max(158, Math.min(206, text.length * 17 + 46), longest * fontSize + 40);
+  const { width, fontSize } = shopSize(text);
   return (
     <button
       type="button"
       className={vertical ? "shop vertical" : "shop"}
       aria-pressed={selected}
       onClick={() => onSelect(sign)}
-      style={{ width, height: HEIGHTS[index % HEIGHTS.length], background: WALLS[(index * 2 + 3) % WALLS.length] }}
+      style={{ width: vertical ? 148 : width, height: HEIGHTS[index % HEIGHTS.length], background: wallOf(index) }}
     >
       <span className="upper">
         <i />

@@ -71,7 +71,10 @@ section { padding: 26px 20px; }
 .chips i { width: 15px; height: 20px; border: 1px solid #1d2a2699; }
 .chips .me { border: 2px dashed var(--red); }
 .pick { background: var(--ink); color: var(--paper); }
-.pick a { display: block; margin-top: 12px; padding: 16px 0; border-top: 1px solid #efe6d244; font: 21px "Do Hyeon", sans-serif; }
+.pick .step { display: block; width: 100%; margin-top: 12px; padding: 16px 0; border-top: 1px solid #efe6d244; font: 21px "Do Hyeon", sans-serif; text-align: left; text-decoration: underline; text-underline-offset: 4px; }
+.pick .step:disabled { cursor: progress; text-decoration: none; }
+.picture img { display: block; width: 100%; max-width: 640px; height: auto; margin: 16px 0; }
+.picture .go { display: inline-flex; align-items: center; background: var(--paper); color: var(--ink); text-decoration: none; }
 .pick small { display: inline-block; width: 100%; margin-top: 4px; font: 15px/1.5 "Gowun Dodum", sans-serif; }
 .pick p { color: #ffe08a; }
 
