@@ -1,30 +1,22 @@
-/** data/names.json의 이름마다 골목을 받아 data/alleys.json에 저장한다. 하나라도 이상하면 저장하지 않는다. */
-import { readFileSync, writeFileSync } from "node:fs";
+/** data/names.json의 이름마다 골목을 받아 data/alleys.json에 저장한다. 오류가 나면 지난 데이터가 그대로 남는다. */
+import { readFileSync, renameSync, writeFileSync } from "node:fs";
 import { createGenRank } from "../lib/genrank.ts";
-import type { Alley } from "../lib/signs.ts";
+import { updateAlleys } from "../lib/update.ts";
 
-const DETAILS_PER_NAME = 5;
-const GAP_MS = 2100; // 분당 30회 한도
 const file = (name: string) => new URL(`../data/${name}`, import.meta.url);
-const pause = () => new Promise((resolve) => setTimeout(resolve, GAP_MS));
+const read = (name: string) => JSON.parse(readFileSync(file(name), "utf8"));
 
-const names: string[] = JSON.parse(readFileSync(file("names.json"), "utf8"));
-const genrank = createGenRank({ key: process.env.GENRANK_API_KEY });
-const weekStart = await genrank.latestWeek();
+const next = await updateAlleys({
+  names: read("names.json"),
+  saved: read("alleys.json"),
+  genrank: createGenRank({ key: process.env.GENRANK_API_KEY }),
+  log: console.log,
+});
 
-const alleys: Alley[] = [];
-for (const name of names) {
-  await pause();
-  const alley = await genrank.alley(name, weekStart);
-  for (const sign of alley.signs.slice(0, DETAILS_PER_NAME)) {
-    await pause();
-    sign.detail = (await genrank.signDetail(sign.id)) ?? undefined;
-  }
-  alleys.push(alley);
-  console.log(name, alley.signs.length);
+if (next) {
+  writeFileSync(file("alleys.json.tmp"), JSON.stringify(next, null, 1) + "\n");
+  renameSync(file("alleys.json.tmp"), file("alleys.json"));
+  console.log(`${next.weekStart} 주, ${next.alleys.length}개 저장`);
+} else {
+  console.log("새 측정이 없습니다.");
 }
-
-const empty = alleys.filter((alley) => alley.signs.length === 0).length;
-if (empty > names.length / 5) throw new Error(`빈 골목이 너무 많습니다: ${empty}/${names.length}. 저장하지 않습니다.`);
-writeFileSync(file("alleys.json"), JSON.stringify({ weekStart, alleys }, null, 1) + "\n");
-console.log(`${weekStart} 주, ${alleys.length}개 저장`);

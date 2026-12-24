@@ -134,15 +134,13 @@ export function AlleyView({ name, alley, examples }: { name: string; alley: Alle
       <nav className="others" aria-label="다른 이름 골목">
         <h2>다른 이름 골목</h2>
         <ul>
-          {examples
-            .filter((example) => example !== name)
-            .map((example) => (
-              <li key={example}>
-                <Link href={`/alley/${encodeURIComponent(example)}`} prefetch={false}>
-                  {example}
-                </Link>
-              </li>
-            ))}
+          {examples.map((example) => (
+            <li key={example}>
+              <Link href={`/alley/${encodeURIComponent(example)}`} prefetch={false}>
+                {example}
+              </Link>
+            </li>
+          ))}
         </ul>
       </nav>
 

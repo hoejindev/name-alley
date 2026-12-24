@@ -1,0 +1,40 @@
+name: 주간 갱신
+# 측정은 일요일에 끝난다. 월요일 04:17(한국 시각)에 받고, 아직이면 토요일까지 날마다 다시 확인한다.
+# 이미 받은 주라면 호출 한 번으로 끝난다.
+on:
+  schedule:
+    - cron: "17 19 * * 0-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run data
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+      - id: changed
+        run: git diff --quiet -- data/alleys.json || echo "yes=1" >> "$GITHUB_OUTPUT"
+      # 자동 커밋은 점검 작업을 부르지 않으므로 올리기 전에 여기서 점검한다.
+      - if: steps.changed.outputs.yes
+        run: npm run build && npm run typecheck && npm test
+      - if: steps.changed.outputs.yes
+        run: npm run check:keys -- --built
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+      - if: steps.changed.outputs.yes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "주간 골목 데이터 갱신" -- data/alleys.json
+          git pull --rebase
+          git push

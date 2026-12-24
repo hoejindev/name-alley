@@ -18,6 +18,13 @@ const detailOfWeek = unstable_cache((id: string, _week: string) => genrank.signD
 
 export const savedAlleys: Alley[] = saved.alleys;
 
+/** 페이지마다 다음 차례의 이름을 보여 줘, 모든 이름이 링크로 이어지게 한다. */
+export function nextNames(name: string, count = 12): string[] {
+  const names = savedAlleys.map((alley) => alley.name);
+  const start = names.indexOf(name) + 1;
+  return [...names.slice(start), ...names.slice(0, start)].filter((other) => other !== name).slice(0, count);
+}
+
 export function findSaved(name: string): Alley | undefined {
   return savedAlleys.find((alley) => alley.name === name);
 }
