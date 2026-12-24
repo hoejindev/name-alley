@@ -2,9 +2,9 @@
 
 import { useEffect, useRef } from "react";
 import { signText } from "@/lib/text.ts";
-import { boardOf, HEIGHTS, shopSize, wallOf } from "@/lib/look.ts";
+import { HEIGHTS, shopSize } from "@/lib/look.ts";
 import type { Sign } from "@/lib/signs.ts";
-import { ShopIcon } from "./ShopIcon";
+import { Garden, Mine, Neighbor, Skyline } from "./Building";
 
 type Props = {
   name: string;
@@ -16,36 +16,35 @@ type Props = {
 
 export function Street({ name, trade, signs, selectedId, onSelect }: Props) {
   const street = useRef<HTMLDivElement>(null);
+  const mine = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (street.current) street.current.scrollLeft = 0;
   }, [name]);
 
   function walkToMine() {
     const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    street.current?.scrollTo({ left: street.current.scrollWidth, behavior: calm ? "auto" : "smooth" });
+    mine.current?.scrollIntoView({ block: "nearest", inline: "center", behavior: calm ? "auto" : "smooth" });
   }
 
   return (
     <div className="alley">
+      <Skyline height={430} />
       <div className="street" ref={street} tabIndex={0} role="group" aria-label={`${name} 골목. 옆으로 넘겨 보세요`}>
         <div className="row">
-          {signs.length === 0 && <span className="lot" />}
+          {signs.length === 0 && (
+            <span className="garden">
+              <Garden />
+            </span>
+          )}
           {signs.map((sign, index) => (
             <Shop key={sign.id} sign={sign} index={index} selected={sign.id === selectedId} onSelect={onSelect} />
           ))}
-          <div className="shop mine">
-            <span className="new">내 간판</span>
-            <span className="sign" style={{ fontSize: name.length > 7 ? 19 : name.length > 5 ? 25 : 32 }}>
-              {name}
-            </span>
-            <span className="trade">{trade}</span>
-            <span className="front">
-              <span className="win" />
-              <span className="door" />
-            </span>
+          <div className="mine" ref={mine}>
+            <Mine name={name} trade={trade} width={290} scale={0.86} />
           </div>
-          <span className="lot" />
-          {signs.length === 0 && <span className="lot" />}
+          <span className="garden">
+            <Garden />
+          </span>
         </div>
       </div>
       <div className="hint">
@@ -66,32 +65,9 @@ export function Street({ name, trade, signs, selectedId, onSelect }: Props) {
 
 function Shop({ sign, index, selected, onSelect }: { sign: Sign; index: number; selected: boolean; onSelect: Props["onSelect"] }) {
   const text = signText(sign.name);
-  const board = boardOf(sign, index);
-  const vertical = text.length <= 5 && index % 3 === 2;
-  const { width, fontSize } = shopSize(text);
   return (
-    <button
-      type="button"
-      className={vertical ? "shop vertical" : "shop"}
-      aria-pressed={selected}
-      onClick={() => onSelect(sign)}
-      style={{ width: vertical ? 148 : width, height: HEIGHTS[index % HEIGHTS.length], background: wallOf(index) }}
-    >
-      <span className="upper">
-        <i />
-        <i />
-        {width > 170 && <i />}
-      </span>
-      <span className="sign" style={{ background: board.background, color: board.color, fontFamily: `"${board.font}", sans-serif`, fontSize }}>
-        {text}
-      </span>
-      <span className="trade">{sign.categoryName}</span>
-      <span className="front">
-        <span className="win">
-          <ShopIcon category={sign.categoryKey} />
-        </span>
-        <span className="door" />
-      </span>
+    <button type="button" className="shop" aria-pressed={selected} onClick={() => onSelect(sign)}>
+      <Neighbor sign={sign} index={index} text={text} trade={sign.categoryName} height={HEIGHTS[index % HEIGHTS.length]} {...shopSize(text)} />
     </button>
   );
 }
@@ -99,6 +75,7 @@ function Shop({ sign, index, selected, onSelect }: { sign: Sign; index: number; 
 export function DarkStreet({ message }: { message: string }) {
   return (
     <div className="alley dark">
+      <Skyline height={430} />
       <div className="street">
         <div className="row" aria-hidden="true">
           {[0, 1, 2, 3, 4, 5].map((index) => (

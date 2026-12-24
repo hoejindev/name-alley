@@ -1,8 +1,7 @@
 /** 화면과 저장용 그림이 함께 쓰는 간판과 건물의 모양 */
 import type { Sign } from "./signs.ts";
 
-const WALLS = ["#d9c9a3", "#a9bfae", "#d98f6c", "#c7b7b0", "#8fae9f", "#e0b04f", "#b9a58a", "#cfd3bd", "#c97b63"];
-export const HEIGHTS = [318, 272, 352, 296, 336, 262];
+export const HEIGHTS = [330, 268, 300, 350, 285, 312];
 const BOARDS = [
   { background: "#c8402b", color: "#fff6df", font: "Black Han Sans" },
   { background: "#f4ecd6", color: "#1f4a3c", font: "Song Myung" },
@@ -15,10 +14,6 @@ const BOARDS = [
 
 export function boardOf(sign: Sign, index: number) {
   return BOARDS[(index * 3 + sign.name.length) % BOARDS.length];
-}
-
-export function wallOf(index: number) {
-  return WALLS[(index * 2 + 3) % WALLS.length];
 }
 
 export function shopSize(text: string) {
