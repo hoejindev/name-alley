@@ -10,7 +10,7 @@ const DAY = 86_400;
 
 /** 실패한 호출은 저장되지 않는다. 측정 주가 바뀌면 새로 받는다. */
 const latestWeek = unstable_cache(() => genrank.latestWeek(), ["week-v1"], { revalidate: DAY / 4 });
-const alleyOfWeek = unstable_cache((name: string, week: string) => genrank.alley(name, week), ["alley-v1"], {
+const alleyOfWeek = unstable_cache((name: string, week: string) => genrank.alley(name, week), ["alley-v2"], {
   revalidate: 8 * DAY,
 });
 const detailOfWeek = unstable_cache((id: string, _week: string) => genrank.signDetail(id), ["sign-v1"], {

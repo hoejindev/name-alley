@@ -6,7 +6,7 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { addCandidate, parseCandidates, shownNames } from "@/lib/candidates.ts";
 import { countTrades, normalizeName, type Alley, type Sign, type SignDetail } from "@/lib/signs.ts";
 import { alleyPath, entityLink, questionLink } from "@/lib/links.ts";
-import { josa, signText } from "@/lib/text.ts";
+import { josa, signText, weekLabel } from "@/lib/text.ts";
 import { isSameTrade, TRADES, type TradeLabel } from "@/lib/trades.ts";
 import { Compare } from "./Compare";
 import { Pick } from "./Pick";
@@ -160,7 +160,7 @@ function Ready({ alley, trade, selected, onSelect }: { alley: Alley; trade: Trad
   return (
     <>
       <Street name={name} trade={trade} signs={signs} selectedId={selected?.id ?? null} onSelect={onSelect} />
-      {selected && <Story key={selected.id} sign={selected} />}
+      {selected && <Story key={selected.id} sign={selected} weekStart={alley.weekStart} />}
       <section>
         {signs.length > 0 ? (
           <>
@@ -210,7 +210,7 @@ function SignList({ signs }: { signs: Sign[] }) {
   );
 }
 
-function Story({ sign }: { sign: Sign }) {
+function Story({ sign, weekStart }: { sign: Sign; weekStart: string }) {
   const [attempt, setAttempt] = useState(0);
   const box = useRef<HTMLDivElement>(null);
   const loaded = useLoaded<SignDetail>(sign.detail ? null : `/api/sign?id=${sign.id}`, sign.detail ?? null, attempt);
@@ -242,7 +242,7 @@ function Story({ sign }: { sign: Sign }) {
           </p>
           <p className="note">
             <a href={questionLink(loaded.value.questionSlug)}>질문 원본</a>{" "}
-            <a href={entityLink(sign.slug)}>이름 원본</a> (GenRank.com)
+            <a href={entityLink(sign.slug)}>이름 원본</a> GenRank.com, {weekLabel(weekStart)}
           </p>
         </>
       )}

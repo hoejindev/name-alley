@@ -47,3 +47,18 @@ test("이름은 공백을 빼고 2~10자만 받는다", () => {
   assert.equal(normalizeName("온유".normalize("NFD")), "온유");
   for (const bad of ["", "온", "가나다라마바사아자차카", "<온유>", "온유/../"]) assert.equal(normalizeName(bad), null, bad);
 });
+
+test("금융 상품, 공원, 누리집은 간판이 되지 않는다", () => {
+  const of = (key: string, name = "온유상점") => pickSigns("온유", [entity({ name, categories: [{ key, name_ko: "" }] })]).length;
+  assert.equal(of("services-financial-creditcards"), 0);
+  assert.equal(of("services-financial-loans"), 0);
+  assert.equal(of("places-sports"), 0);
+  assert.equal(of("services-health-pediatrics", "온유병원 누리집"), 0);
+  assert.equal(of("services-health-pediatrics", "온유병원"), 1);
+});
+
+test("덧붙임만 다른 같은 업종의 이름은 한 번만 건다", () => {
+  const names = (list: Partial<SearchEntity>[]) => pickSigns("온유", list.map(entity)).map((sign) => sign.name);
+  assert.deepEqual(names([{ name: "온유학원" }, { name: "온유학원 (Onyu)" }, { name: "온유학원 강남점" }]), ["온유학원", "온유학원 강남점"]);
+  assert.equal(names([{ name: "온유" }, { name: "온유", categories: [{ key: "places-cafes", name_ko: "카페" }] }]).length, 2);
+});

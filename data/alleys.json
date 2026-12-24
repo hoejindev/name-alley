@@ -510,20 +510,6 @@
      }
     },
     {
-     "id": "dbce9705-794f-4951-b0d4-6d55c0971fa7",
-     "slug": "하늘강아지-반려동물-장례식장-경기-광주",
-     "name": "하늘강아지 반려동물 장례식장 (경기 광주)",
-     "categoryKey": "services-pets-funeral",
-     "categoryName": "반려동물 장례",
-     "detail": {
-      "question": "24시간 운영하는 반려동물 장례식장 추천해 줘",
-      "questionSlug": "pets-funeral-best-general",
-      "mentions": 4,
-      "trials": 26,
-      "questionCount": 2
-     }
-    },
-    {
      "id": "23b8f993-bc46-4947-b456-a2ef825d7098",
      "slug": "하늘라인의원",
      "name": "하늘라인의원",
@@ -557,13 +543,6 @@
      "name": "하늘ESG센터",
      "categoryKey": "services-professional-consulting",
      "categoryName": "컨설팅 회사"
-    },
-    {
-     "id": "5910fa42-e6d6-4529-bac3-fe1e2f61fd6e",
-     "slug": "하늘강아지-반려동물-장례식장-organization",
-     "name": "하늘강아지 반려동물 장례식장 (기관 및 단체)",
-     "categoryKey": "services-pets-funeral",
-     "categoryName": "반려동물 장례"
     },
     {
      "id": "f7fbd82a-3a1a-4b14-80a7-fe945a34aef3",
@@ -1117,13 +1096,6 @@
      "name": "미소가인피부과의원 일산점",
      "categoryKey": "services-health-dermatology",
      "categoryName": "피부과"
-    },
-    {
-     "id": "e68093f9-cea3-4ca0-8570-c3ec33954dc1",
-     "slug": "미소금융",
-     "name": "미소금융",
-     "categoryKey": "services-financial-loans",
-     "categoryName": "대출 서비스"
     }
    ],
    "hasMore": true
@@ -1735,34 +1707,6 @@
      }
     },
     {
-     "id": "801bb016-0371-444f-95ab-bd97c2b147f5",
-     "slug": "달빛어린이병원-누리집",
-     "name": "달빛어린이병원 누리집",
-     "categoryKey": "services-health-pediatrics",
-     "categoryName": "소아과",
-     "detail": {
-      "question": "합리적인 비용의 소아과는?",
-      "questionSlug": "pediatric-clinics-offer-good-care-reasonable-costs-ko",
-      "mentions": 1,
-      "trials": 3,
-      "questionCount": 1
-     }
-    },
-    {
-     "id": "1d6297bb-1df8-445c-8f1f-191918ccd11a",
-     "slug": "달빛어린이병원-대표홈페이지",
-     "name": "달빛어린이병원 대표홈페이지",
-     "categoryKey": "services-health-pediatrics",
-     "categoryName": "소아과",
-     "detail": {
-      "question": "밤이나 주말에 갈 만한 야간 진료 소아과 어디가 좋아?",
-      "questionSlug": "health-pediatrics-best-night-care",
-      "mentions": 1,
-      "trials": 26,
-      "questionCount": 1
-     }
-    },
-    {
      "id": "58409334-418e-46ae-9ec5-6c042f3b5751",
      "slug": "달빛오름-경주-오토캠핑장",
      "name": "달빛오름 경주 오토캠핑장",
@@ -1776,20 +1720,6 @@
    "name": "햇살",
    "weekStart": "2026-12-20",
    "signs": [
-    {
-     "id": "4e42a712-3154-4226-bb36-049c4f5e651a",
-     "slug": "햇살론",
-     "name": "햇살론",
-     "categoryKey": "services-financial-loans",
-     "categoryName": "대출 서비스",
-     "detail": {
-      "question": "개인 대출에 가장 좋은 금융사는?",
-      "questionSlug": "lenders-personal-loans-ko",
-      "mentions": 1,
-      "trials": 3,
-      "questionCount": 1
-     }
-    },
     {
      "id": "94e36dc5-ee4b-461c-bacc-01b91ce42a73",
      "slug": "햇살배관설비",
@@ -2187,20 +2117,6 @@
       "mentions": 7,
       "trials": 26,
       "questionCount": 2
-     }
-    },
-    {
-     "id": "54a7ebab-34b9-48d9-96df-ced97ddbc61a",
-     "slug": "가온-올포인트-체크카드",
-     "name": "가온 올포인트 체크카드",
-     "categoryKey": "services-financial-creditcards",
-     "categoryName": "신용카드",
-     "detail": {
-      "question": "혜택 좋은 체크카드 추천해 줘",
-      "questionSlug": "financial-creditcards-best-general-5",
-      "mentions": 2,
-      "trials": 26,
-      "questionCount": 1
      }
     },
     {
@@ -2680,20 +2596,6 @@
    "weekStart": "2026-12-20",
    "signs": [
     {
-     "id": "b50ae093-e46e-47ef-a751-c39a7a154bef",
-     "slug": "아라-자전거길-김포-아라여객터미널-인천-정서진",
-     "name": "아라 자전거길 (김포 아라여객터미널 ~ 인천 정서진)",
-     "categoryKey": "places-sports",
-     "categoryName": "스포츠 및 레크리에이션",
-     "detail": {
-      "question": "자전거 타기 좋은 코스 추천해 줘",
-      "questionSlug": "sports-best-general-9",
-      "mentions": 4,
-      "trials": 26,
-      "questionCount": 1
-     }
-    },
-    {
      "id": "b9c089e1-a7f7-4eba-9351-c182785c48df",
      "slug": "아라리-북촌",
      "name": "아라리 북촌",
@@ -2717,34 +2619,6 @@
       "question": "상견례 장소로 많이 가는 곳 추천해 줘",
       "questionSlug": "events-banquet-best-general-4",
       "mentions": 1,
-      "trials": 26,
-      "questionCount": 1
-     }
-    },
-    {
-     "id": "44433e8b-74bc-4a00-93e1-8a926fe7912e",
-     "slug": "아라마리나",
-     "name": "아라마리나",
-     "categoryKey": "places-sports",
-     "categoryName": "스포츠 및 레크리에이션",
-     "detail": {
-      "question": "수상 스포츠를 즐기기 가장 좋은 곳은?",
-      "questionSlug": "places-water-sports-ko",
-      "mentions": 3,
-      "trials": 26,
-      "questionCount": 1
-     }
-    },
-    {
-     "id": "4a3bc50c-4225-421a-aafe-5673c1ca5371",
-     "slug": "아라뱃길",
-     "name": "아라뱃길",
-     "categoryKey": "places-sports",
-     "categoryName": "스포츠 및 레크리에이션",
-     "detail": {
-      "question": "자전거 타기 좋은 코스 추천해 줘",
-      "questionSlug": "sports-best-general-9",
-      "mentions": 4,
       "trials": 26,
       "questionCount": 1
      }
@@ -3814,13 +3688,6 @@
      "categoryName": "유학원"
     },
     {
-     "id": "927329e1-74e8-4e80-8236-e110ae836b2c",
-     "slug": "라임에듀케이션-lime-education",
-     "name": "라임에듀케이션 (Lime Education)",
-     "categoryKey": "services-education-study-abroad",
-     "categoryName": "유학원"
-    },
-    {
      "id": "de5bcd16-03db-463f-b974-c0a611da924d",
      "slug": "라임에스테틱",
      "name": "라임에스테틱",
@@ -3983,20 +3850,6 @@
      "detail": {
       "question": "고양이 전용 캣호텔 시설 좋은 곳 추천해 줘",
       "questionSlug": "pets-boarding-best-cat-boarding",
-      "mentions": 1,
-      "trials": 26,
-      "questionCount": 1
-     }
-    },
-    {
-     "id": "4ea3915c-4aa4-45b0-a1a5-23e4545a125b",
-     "slug": "민트병원-여성의학센터",
-     "name": "민트병원 (여성의학센터)",
-     "categoryKey": "services-health-obgyn",
-     "categoryName": "산부인과",
-     "detail": {
-      "question": "자궁근종 치료 잘하는 산부인과 추천해 줘",
-      "questionSlug": "health-obgyn-best-gynecology-care",
       "mentions": 1,
       "trials": 26,
       "questionCount": 1
@@ -5212,13 +5065,6 @@
      "name": "더원츠",
      "categoryKey": "services-health-hair-transplant",
      "categoryName": "탈모 및 모발이식 클리닉"
-    },
-    {
-     "id": "44e5ff35-2d05-4e5e-9d24-296159de173e",
-     "slug": "더원학원-the-won",
-     "name": "더원학원 (The Won)",
-     "categoryKey": "services-education-math",
-     "categoryName": "수학학원"
     }
    ],
    "hasMore": true
@@ -6131,20 +5977,6 @@
      }
     },
     {
-     "id": "4593a427-8cc1-4a34-be8e-8489267bc461",
-     "slug": "청춘대로-톡톡카드",
-     "name": "청춘대로 톡톡카드",
-     "categoryKey": "services-financial-creditcards",
-     "categoryName": "신용카드",
-     "detail": {
-      "question": "사회초년생 첫 신용카드 뭐가 좋아?",
-      "questionSlug": "financial-creditcards-best-general-6",
-      "mentions": 8,
-      "trials": 26,
-      "questionCount": 1
-     }
-    },
-    {
      "id": "775d57b3-0bbc-42f7-b3aa-08398f6e08bb",
      "slug": "청춘미나리식당",
      "name": "청춘미나리식당",
@@ -6696,13 +6528,6 @@
       "trials": 26,
       "questionCount": 5
      }
-    },
-    {
-     "id": "133f1a55-0d03-4ada-a96c-8a29fa388503",
-     "slug": "밝은세상안과-부산-부산진구",
-     "name": "밝은세상안과 (부산 부산진구)",
-     "categoryKey": "services-health-ophthalmology",
-     "categoryName": "안과"
     },
     {
      "id": "bd387ba3-92a0-4630-afd3-3c6f40576843",
